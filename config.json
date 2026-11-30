@@ -133,10 +133,6 @@
   "programadas": {
     "2026-11-30 7": {
       "tipo": "frase"
-    },
-    "2026-11-30 13": {
-      "tipo": "clima",
-      "plantilla": "Hoy hace {max}°. Yo no estoy caliente, el que está caliente es Medellín. Yo soy un santo."
     }
   }
 }
