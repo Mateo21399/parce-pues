@@ -12,6 +12,7 @@ import os
 import random
 import subprocess
 import sys
+import tempfile
 import time
 from datetime import datetime
 from pathlib import Path
@@ -133,7 +134,7 @@ def hacer_frase(config, hist, momento):
         for _ in range(3):
             texto = ia.frase(config, tema, recientes)
             if texto and not H.ya_usada(texto, hist):
-                return {"tipo": "frase", "texto": texto, "origen": "ia"}
+                return {"tipo": "frase", "texto": texto, "origen": "ia", "tema": tema}
     usadas = H.usadas(hist)
     random.shuffle(temas)
     for tema in temas + list(banco):
@@ -141,7 +142,7 @@ def hacer_frase(config, hist, momento):
             continue
         libres = [f for f in banco.get(tema, []) if H.normalizar(f) not in usadas]
         if libres:
-            return {"tipo": "frase", "texto": random.choice(libres), "origen": "banco"}
+            return {"tipo": "frase", "texto": random.choice(libres), "origen": "banco", "tema": tema}
     return None
 
 
@@ -286,6 +287,42 @@ def url_publica(ruta):
     raise RuntimeError(f"La imagen no quedó pública: {url}")
 
 
+PALABRAS_DICIEMBRE = ["diciembre", "navidad", "novena", "natilla", "bunuelo", "pesebre", "alumbrado",
+                      "aguinaldo", "polvora", "arbolito", "parranda", "regalo", "aguardiente",
+                      "el 7", "velitas", "24", "31", "ano nuevo", "fin de ano"]
+
+
+def va_con_musica(pub, config):
+    """Frases de diciembre salen como Reel con música (si está activado en config.json)."""
+    if not config.get("reels_diciembre") or pub["tipo"] != "frase":
+        return False
+    if pub.get("tema") == "diciembre":
+        return True
+    t = " " + H.normalizar(pub["texto"]) + " "
+    return any(f" {p} " in t or (len(p) > 4 and p in t) for p in PALABRAS_DICIEMBRE)
+
+
+def publicar_reel(config, pub, ruta_post, caption):
+    """Crea el video con música decembrina y lo publica como Reel. Devuelve los ids (vacío si falla)."""
+    import meta
+    from video import crear_reel
+    ids = {}
+    try:
+        ruta_mp4 = Path(tempfile.gettempdir()) / (ruta_post.stem + ".mp4")
+        crear_reel(ruta_post, config, ruta_mp4)
+    except Exception as e:
+        print(f"[error] no se pudo hacer el video: {e}")
+        return ids
+    for red, funcion, activa in (("instagram", meta.instagram_reel, meta.credenciales()["instagram"]),
+                                 ("facebook", meta.facebook_reel, meta.credenciales()["pagina"])):
+        if activa and config["publicar_en"].get(red):
+            try:
+                ids[red] = funcion(config, ruta_mp4, caption)
+            except Exception as e:
+                print(f"[error] reel en {red}: {e}")
+    return ids
+
+
 def publicar_historia(config, ruta_post):
     """Sube la versión en historia de una publicación. Si falla, no afecta la publicación normal."""
     import meta
@@ -384,12 +421,16 @@ def main():
     url = url_publica(ruta)
 
     ids, errores = {}, []
-    if config["publicar_en"].get("instagram") and meta.credenciales()["instagram"]:
+    if va_con_musica(pub, config):
+        ids = publicar_reel(config, pub, ruta, caption)
+        if ids:
+            pub["reel"] = True
+    if "instagram" not in ids and config["publicar_en"].get("instagram") and meta.credenciales()["instagram"]:
         try:
             ids["instagram"] = meta.instagram(config, url, caption)
         except Exception as e:
             errores.append(f"Instagram: {e}")
-    if config["publicar_en"].get("facebook") and meta.credenciales()["pagina"]:
+    if "facebook" not in ids and config["publicar_en"].get("facebook") and meta.credenciales()["pagina"]:
         try:
             ids["facebook"] = meta.facebook(config, url, caption)
         except Exception as e:

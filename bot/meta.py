@@ -74,3 +74,51 @@ def facebook_historia(config, url_imagen):
                  {"url": url_imagen, "published": "false", "access_token": c["token"]})["id"]
     r = _post(config, f"{c['pagina']}/photo_stories", {"photo_id": foto, "access_token": c["token"]})
     return r.get("post_id") or r.get("id") or str(r)
+
+
+def _esperar_instagram(config, contenedor, token, intentos=60):
+    for _ in range(intentos):  # los videos se demoran más en procesar
+        estado = requests.get(_url(config, contenedor),
+                              params={"fields": "status_code,status", "access_token": token}, timeout=30).json()
+        if estado.get("status_code") == "FINISHED":
+            return
+        if estado.get("status_code") == "ERROR":
+            raise RuntimeError(f"Instagram no pudo procesar el video: {estado}")
+        time.sleep(8)
+    raise RuntimeError("Instagram se demoró demasiado procesando el video")
+
+
+def _subir_bytes(url, token, ruta):
+    datos = open(ruta, "rb").read()
+    r = requests.post(url, data=datos, timeout=300, headers={
+        "Authorization": f"OAuth {token}", "offset": "0", "file_size": str(len(datos))})
+    j = r.json()
+    if r.status_code != 200 or "error" in j or j.get("success") is False:
+        raise RuntimeError(f"No se pudo subir el video: {j}")
+    return j
+
+
+def instagram_reel(config, ruta_mp4, texto):
+    """Sube el video directo a Instagram (sin necesitar una dirección pública) y lo publica como Reel."""
+    c = credenciales()
+    j = _post(config, f"{c['instagram']}/media", {
+        "media_type": "REELS", "upload_type": "resumable", "caption": texto,
+        "share_to_feed": "true", "access_token": c["token"]})
+    contenedor = j["id"]
+    url = j.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{config.get('graph_version', 'v23.0')}/{contenedor}"
+    _subir_bytes(url, c["token"], ruta_mp4)
+    _esperar_instagram(config, contenedor, c["token"])
+    return _post(config, f"{c['instagram']}/media_publish",
+                 {"creation_id": contenedor, "access_token": c["token"]})["id"]
+
+
+def facebook_reel(config, ruta_mp4, texto):
+    c = credenciales()
+    inicio = _post(config, f"{c['pagina']}/video_reels", {"upload_phase": "start", "access_token": c["token"]})
+    video = inicio["video_id"]
+    url = inicio.get("upload_url") or f"https://rupload.facebook.com/video-upload/{config.get('graph_version', 'v23.0')}/{video}"
+    _subir_bytes(url, c["token"], ruta_mp4)
+    _post(config, f"{c['pagina']}/video_reels", {
+        "upload_phase": "finish", "video_id": video, "video_state": "PUBLISHED",
+        "description": texto, "access_token": c["token"]})
+    return video
