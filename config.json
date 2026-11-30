@@ -136,5 +136,7 @@
     }
   },
   "_reels_ayuda": "true = las frases de diciembre salen como Reel con música decembrina propia (sin derechos de autor). false = salen como foto normal.",
-  "reels_diciembre": false
+  "reels_diciembre": false,
+  "_estilo_musica_ayuda": "Música de los Reels: cumbia, chucu, papayera, marimba o variado (una distinta cada vez).",
+  "estilo_musica": "chucu"
 }

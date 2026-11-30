@@ -55,13 +55,16 @@ def _dibujar_luces(capa, puntos, t, pulso):
     return capa
 
 
-def crear_reel(ruta_post, config, ruta_mp4, variante=None):
+def crear_reel(ruta_post, config, ruta_mp4, variante=None, estilo=None):
     """Crea el video MP4 (1080x1920, ~20 s) a partir de la imagen de la publicación."""
     ruta_mp4 = Path(ruta_mp4)
     ruta_mp4.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as tmp:
         wav = Path(tmp) / "musica.wav"
-        dur = musica.componer(wav, variante=variante)
+        estilo = estilo or config.get("estilo_musica", "chucu")
+        if estilo == "variado":
+            estilo = random.choice(musica.ESTILOS)
+        dur = musica.componer(wav, estilo=estilo, variante=variante)
         base = _base(config)
         post = Image.open(ruta_post).convert("RGB")
         ancho = 940
@@ -72,11 +75,11 @@ def crear_reel(ruta_post, config, ruta_mp4, variante=None):
         sombra = sombra.filter(ImageFilter.GaussianBlur(16))
         puntos = _luces()
         cy = 400 + post.height // 2
-        beat = 60 / musica.BPM
+        beat = 60 / musica.BPM[estilo]
         cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
                "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", str(wav),
                "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
-               "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-shortest", "-movflags", "+faststart",
+               "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-shortest", "-movflags", "+faststart",
                str(ruta_mp4)]
         proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
         for k in range(int(dur * FPS)):
