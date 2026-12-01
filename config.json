@@ -4,6 +4,9 @@
   "zona_horaria": "America/Bogota",
   "_horarios_ayuda": "Hora (formato 24h, hora Colombia) -> tipos posibles. Se elige uno al azar. Tipos: frase, clima, noticia, curiosidad, leyenda, barrio, pueblo. Para publicar mas o menos veces al dia, agregue o quite horas.",
   "horarios": {
+    "6": [
+      "frase"
+    ],
     "7": [
       "clima",
       "frase"
