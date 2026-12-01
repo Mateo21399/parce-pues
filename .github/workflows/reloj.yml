@@ -32,11 +32,18 @@ jobs:
           from zoneinfo import ZoneInfo
           c = json.load(open("config.json"))
           ahora = datetime.now(ZoneInfo(c["zona_horaria"]))
-          horas = sorted(int(h) for h in c["horarios"])
+          def horas_del_dia(fecha):
+              horarios = dict(c["horarios"])
+              extra = c.get("extras_por_fecha", {}).get(fecha, {})
+              for h in extra.get("quitar", []):
+                  horarios.pop(str(h), None)
+              horarios.update({str(h): v for h, v in extra.get("agregar", {}).items()})
+              return sorted(int(h) for h in horarios)
           candidatos = []
-          for dias in (0, 1):
-              for h in horas:
-                  t = (ahora + timedelta(days=dias)).replace(hour=h, minute=1, second=0, microsecond=0)
+          for dias in (0, 1, 2):
+              dia = ahora + timedelta(days=dias)
+              for h in horas_del_dia(dia.strftime("%Y-%m-%d")):
+                  t = dia.replace(hour=h, minute=1, second=0, microsecond=0)
                   if t > ahora + timedelta(minutes=1):
                       candidatos.append(t)
           siguiente = min(candidatos)

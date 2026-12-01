@@ -4,18 +4,19 @@
   "zona_horaria": "America/Bogota",
   "_horarios_ayuda": "Hora (formato 24h, hora Colombia) -> tipos posibles. Se elige uno al azar. Tipos: frase, clima, noticia, curiosidad, leyenda, barrio, pueblo. Para publicar mas o menos veces al dia, agregue o quite horas.",
   "horarios": {
-    "6": [
-      "frase"
-    ],
     "7": [
       "clima",
       "frase"
     ],
-    "9": [
-      "frase"
+    "10": [
+      "frase",
+      "curiosidad"
     ],
-    "11": [
-      "frase"
+    "13": [
+      "curiosidad",
+      "leyenda",
+      "barrio",
+      "pueblo"
     ],
     "16": [
       "frase",
@@ -32,6 +33,26 @@
       "leyenda",
       "frase"
     ]
+  },
+  "_extras_ayuda": "Cambios solo para un día: 'AAAA-MM-DD': {agregar: {hora: [tipos]}, quitar: [horas]}. Al día siguiente vuelve solo el horario normal.",
+  "extras_por_fecha": {
+    "2026-12-01": {
+      "agregar": {
+        "6": [
+          "frase"
+        ],
+        "9": [
+          "frase"
+        ],
+        "11": [
+          "frase"
+        ]
+      },
+      "quitar": [
+        "10",
+        "13"
+      ]
+    }
   },
   "ciudad": {
     "nombre": "Medellín",

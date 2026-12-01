@@ -10,6 +10,7 @@ import argparse
 import json
 import os
 import random
+import re
 import subprocess
 import sys
 import tempfile
@@ -61,10 +62,21 @@ def ahora(config):
     return datetime.now(ZoneInfo(config["zona_horaria"]))
 
 
+def horarios_del_dia(config, fecha):
+    """Horario normal + cambios solo para ese día (config.json -> "extras_por_fecha")."""
+    horarios = dict(config["horarios"])
+    extra = config.get("extras_por_fecha", {}).get(fecha, {})
+    for hora in extra.get("quitar", []):
+        horarios.pop(str(hora), None)
+    for hora, tipos in extra.get("agregar", {}).items():
+        horarios[str(hora)] = tipos
+    return horarios
+
+
 def turno_pendiente(config, hist, momento):
     """Devuelve la hora del turno que toca (o None). Acepta hasta 1 hora de retraso de GitHub."""
     fecha = momento.strftime("%Y-%m-%d")
-    for hora in sorted(config["horarios"], key=int, reverse=True):
+    for hora in sorted(horarios_del_dia(config, fecha), key=int, reverse=True):
         h = int(hora)
         if h <= momento.hour <= h + 1 and not H.turno_publicado(hist, fecha, hora):
             return hora
@@ -83,19 +95,54 @@ def temas_de_temporada(momento):
     return temas
 
 
-def tomar_idea(config, hist):
+FECHA_IDEA = re.compile(r"^@(\d{4}-\d{2}-\d{2}) (\d{1,2}) ")
+HORA_IDEA = re.compile(r"^@(\d{1,2}) ")
+
+
+def _leer_ideas():
     archivo = RAIZ / "ideas.txt"
-    if os.environ.get("PARCE_PRUEBA") or not archivo.exists():  # en prueba no se gastan las ideas
+    if not archivo.exists():
+        return []
+    return [l.strip() for l in archivo.read_text(encoding="utf-8").splitlines()
+            if l.strip() and not l.strip().startswith("#")]
+
+
+def idea_fija(linea, turno, fecha):
+    """True si la idea está fijada a esta hora ("@10 frase") o a esta fecha y hora ("@2026-12-24 19 frase")."""
+    m = FECHA_IDEA.match(linea)
+    if m:
+        return m.group(1) == fecha and m.group(2) == str(turno)
+    m = HORA_IDEA.match(linea)
+    return bool(m) and m.group(1) == str(turno)
+
+
+def cuerpo_idea(linea):
+    m = FECHA_IDEA.match(linea) or HORA_IDEA.match(linea)
+    return linea[m.end():] if m else linea
+
+
+def limpiar_ideas_vencidas(hoy):
+    """Borra las ideas con fecha que ya pasó (así no salen tarde, por ejemplo un "feliz 1 de diciembre" el día 2)."""
+    archivo = RAIZ / "ideas.txt"
+    if not archivo.exists():
+        return
+    lineas = archivo.read_text(encoding="utf-8").splitlines()
+    quedan = [l for l in lineas if not ((m := FECHA_IDEA.match(l.strip())) and m.group(1) < hoy)]
+    if quedan != lineas:
+        archivo.write_text("\n".join(quedan) + "\n", encoding="utf-8")
+
+
+def tomar_idea(config, hist):
+    if os.environ.get("PARCE_PRUEBA") or not (RAIZ / "ideas.txt").exists():  # en prueba no se gastan las ideas
         return None
     turno = os.environ.get("PARCE_TURNO", "")
-    candidatas = [l.strip() for l in archivo.read_text(encoding="utf-8").splitlines()
-                  if l.strip() and not l.strip().startswith("#")]
-    # primero las fijadas a esta hora ("@10 frase"), luego las libres; las fijadas a otra hora esperan
-    fijas = [l for l in candidatas if l.startswith(f"@{turno} ")]
+    fecha = os.environ.get("PARCE_FECHA", "")
+    candidatas = _leer_ideas()
+    # primero las fijadas a esta hora, luego las libres; las fijadas a otra hora o fecha esperan
+    fijas = [l for l in candidatas if idea_fija(l, turno, fecha)]
     libres = [l for l in candidatas if not l.startswith("@")]
     for idea in fijas + libres:
-        cuerpo = idea.split(" ", 1)[1] if idea.startswith("@") else idea
-        texto, _, tags = cuerpo.partition("||")  # opcional: "frase || #tag1 #tag2"
+        texto, _, tags = cuerpo_idea(idea).partition("||")  # opcional: "frase || #tag1 #tag2"
         texto, tags = texto.strip(), tags.split()
         import ia
         if ia.disponible(config):
@@ -107,10 +154,8 @@ def tomar_idea(config, hist):
     return None
 
 
-def hay_idea_fija(turno):
-    archivo = RAIZ / "ideas.txt"
-    return archivo.exists() and any(l.strip().startswith(f"@{turno} ")
-                                    for l in archivo.read_text(encoding="utf-8").splitlines())
+def hay_idea_fija(turno, fecha):
+    return any(idea_fija(l, turno, fecha) for l in _leer_ideas())
 
 
 def quitar_idea(idea):
@@ -375,8 +420,8 @@ def main():
     if args.tipo:
         opciones, turno = [args.tipo], turno or f"manual-{momento:%H%M}"
     elif turno:
-        opciones = config["horarios"][turno]
-        if hay_idea_fija(turno):
+        opciones = horarios_del_dia(config, momento.strftime("%Y-%m-%d"))[turno]
+        if hay_idea_fija(turno, momento.strftime("%Y-%m-%d")):
             opciones = ["frase"]
     elif args.prueba:
         opciones, turno = TIPOS, "prueba"
@@ -388,6 +433,9 @@ def main():
     if args.prueba or not meta.configurado():
         os.environ["PARCE_PRUEBA"] = "1"
     os.environ["PARCE_TURNO"] = str(turno)
+    os.environ["PARCE_FECHA"] = momento.strftime("%Y-%m-%d")
+    if not os.environ.get("PARCE_PRUEBA"):
+        limpiar_ideas_vencidas(momento.strftime("%Y-%m-%d"))
 
     programada = config.get("programadas", {}).get(f"{momento:%Y-%m-%d} {turno}")
     pub = None
