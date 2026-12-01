@@ -85,11 +85,25 @@ def turno_pendiente(config, hist, momento):
 
 # ---------------------------------------------------------------- contenido
 
+TEMPORADA = ("diciembre", "enero", "velitas", "novena", "nochebuena", "inocentes", "fin_de_ano")
+
+
 def temas_de_temporada(momento):
+    """Temas de frases según la fecha. Las fechas especiales pesan más (velitas, novenas, 24, 28, 31)."""
     temas = ["general", "general", "actitud", "actitud", "familia", "amor", "trabajo", "ciudad"]
     m, d = momento.month, momento.day
     if m == 12 or (m == 1 and d <= 6):
-        temas += ["diciembre"] * 5
+        temas += ["diciembre"] * (8 if m == 12 else 4)
+    if m == 12 and 5 <= d <= 8:
+        temas += ["velitas"] * 8
+    if m == 12 and 16 <= d <= 24:
+        temas += ["novena"] * 6
+    if m == 12 and 23 <= d <= 25:
+        temas += ["nochebuena"] * 8
+    if m == 12 and d == 28:
+        temas += ["inocentes"] * 8
+    if (m == 12 and d >= 29) or (m == 1 and d == 1):
+        temas += ["fin_de_ano"] * 8
     if m == 1:
         temas += ["enero"] * 3
     return temas
@@ -183,7 +197,7 @@ def hacer_frase(config, hist, momento):
     usadas = H.usadas(hist)
     random.shuffle(temas)
     for tema in temas + list(banco):
-        if tema in ("diciembre", "enero") and tema not in temas:
+        if tema in TEMPORADA and tema not in temas:
             continue
         libres = [f for f in banco.get(tema, []) if H.normalizar(f) not in usadas]
         if libres:
@@ -193,11 +207,14 @@ def hacer_frase(config, hist, momento):
 
 def hacer_historia(tipo, hist, titulo=None):
     usadas = H.usadas(hist)
+    mes = datetime.now(ZoneInfo("America/Bogota")).month
     libres = [x for x in leer_json("contenido/historias.json").get(tipo, [])
-              if H.normalizar(x["texto"]) not in usadas and (titulo is None or x["titulo"] == titulo)]
+              if H.normalizar(x["texto"]) not in usadas and (titulo is None or x["titulo"] == titulo)
+              and (titulo is not None or not x.get("meses") or mes in x["meses"])]
     if not libres:
         return None
-    x = random.choice(libres)
+    de_temporada = [x for x in libres if x.get("meses")]
+    x = random.choice(de_temporada if de_temporada and random.random() < 0.6 else libres)
     return {"tipo": tipo, "titulo": x["titulo"], "texto": x["texto"], "detalle": x.get("detalle", ""),
             "origen": "banco"}
 

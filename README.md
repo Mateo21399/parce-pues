@@ -9,9 +9,11 @@ Este programa crea y publica solo, en Instagram y Facebook:
 
 Nunca repite: todo lo publicado queda anotado en `historial.json`.
 
-**Horario:** 6 publicaciones al día, a las 7 a. m., 10 a. m., 1 p. m., 4 p. m., 7 p. m. y 9 p. m. (hora Colombia). Se cambia en `config.json` → `horarios`.
+**Horario:** 6 publicaciones al día, a las 7 a. m., 10 a. m., 1 p. m., 4 p. m., 7 p. m. y 9 p. m. (hora Colombia). Cada publicación sale también como **historia** en Instagram y Facebook.
 
-**Lo único que usted hace:** borrar desde la app lo que no le guste, y escribir ideas en `ideas.txt` (una por línea). El programa las usa primero.
+**Diciembre:** el programa sabe qué fecha es. En diciembre saca más frases decembrinas, y en las fechas especiales usa frases de esa fecha: velitas (5 al 8), novenas (16 al 24), Nochebuena y Navidad (23 al 25), Día de los Inocentes (28) y fin de año (29 al 1 de enero). En el turno de la 1 p. m. salen curiosidades de diciembre (la novena, los aguinaldos, las doce uvas...).
+
+**Lo único que usted hace:** borrar desde la app lo que no le guste, y escribir ideas en `ideas.txt`. El programa las usa primero.
 
 ---
 
@@ -39,7 +41,7 @@ Nunca repite: todo lo publicado queda anotado en `historial.json`.
    - `META_TOKEN`
    - `FB_PAGE_ID`
    - `IG_USER_ID`
-   - `ANTHROPIC_API_KEY` *(opcional: activa frases nuevas inventadas por IA y las noticias con humor. Se saca en console.anthropic.com; cuesta aprox. 1 a 3 dólares al mes con 4 publicaciones diarias.)*
+   - `ANTHROPIC_API_KEY` *(opcional: activa frases nuevas inventadas por IA y las noticias con humor. Se saca en console.anthropic.com; cuesta aprox. 1 a 3 dólares al mes con 6 publicaciones diarias.)*
 3. Pestaña **Actions** → si pregunta, pulse **Enable workflows**.
 4. Para probar: **Actions → Publicar en Parce Pues → Run workflow**, escriba `frase` y pulse el botón verde. En un minuto debe aparecer en Instagram y Facebook.
 
@@ -49,15 +51,30 @@ Desde ahí, GitHub revisa cada hora y publica solo cuando toca. Es gratis para r
 
 ## Para el día a día
 
+Todos los cambios se hacen en GitHub, desde el celular o el PC: abra el archivo, toque el lápiz ✏️, cambie y toque **Commit changes** (botón verde). Si no toca ese botón, el cambio no queda guardado.
+
 | Quiero... | Haga esto |
 |---|---|
 | Borrar una publicación | Bórrela en Instagram/Facebook. No se vuelve a publicar. |
-| Sugerir una idea | Edite `ideas.txt` en GitHub (lápiz ✏️), una idea por línea, y guarde. |
-| Fijar una frase a una hora | En `ideas.txt` empiece la línea con la hora: `@10 su frase` (sale a las 10). |
+| Sugerir una frase | En `ideas.txt`, escriba la frase en una línea nueva. Sale en el próximo turno de frase. |
+| Fijar una frase a una hora (cualquier día) | `@10 su frase` → sale a las 10 a. m. |
+| Fijar una frase a un día y hora exactos | `@2026-12-24 19 su frase` → sale el 24 de diciembre a las 7 p. m. Si ese día pasa, se borra sola. |
 | Ponerle hashtags propios | Al final de la línea: `su frase \|\| #Tag1 #Tag2` |
-| Publicar más o menos veces | En `config.json`, agregue o quite horas en `horarios`. |
-| Publicar algo ya mismo | Actions → Run workflow → escriba el tipo (frase, leyenda, clima...). |
-| Pausar la página | Actions → Publicar en Parce Pues → `...` → **Disable workflow**. |
+| Publicar más o menos veces todos los días | En `config.json`, en `horarios`, agregue o quite horas. |
+| Agregar o quitar una hora **solo un día** | En `config.json`, en `extras_por_fecha`: `"2026-12-24": {"agregar": {"23": ["frase"]}, "quitar": ["10"]}`. Al día siguiente vuelve solo el horario normal. |
+| Publicar algo ya mismo | Actions → **Publicar en Parce Pues** → Run workflow → escriba el tipo (frase, curiosidad, leyenda...). |
+| Pausar la página | Actions → **Reloj de Parce Pues** → `...` → **Disable workflow**, y lo mismo en **Publicar en Parce Pues**. Para volver: **Enable workflow** en los dos y luego Run workflow en el Reloj. |
+
+## Cómo se mantiene en hora (el "Reloj")
+GitHub tiene un horario automático, pero a veces se retrasa o no arranca. Por eso hay un **Reloj** (pestaña Actions → *Reloj de Parce Pues*) que espera hasta la próxima hora de publicación, dispara la publicación y se vuelve a lanzar solo. Siempre debe haber un Reloj en amarillo (corriendo). Además, el horario de GitHub revisa cada hora y revive el Reloj cada 6 horas por si se cae. Nunca sale una publicación repetida: si un turno ya salió, el programa no lo vuelve a sacar.
+
+**Si un día no salen publicaciones:** Actions → *Reloj de Parce Pues* → **Run workflow**. Con eso arranca de nuevo.
+
+## Cosas que solo usted puede hacer
+- **No cambiar la contraseña de Facebook sin avisar** ni quitar la app "Parce pues bot" de su cuenta: eso invalida el permiso para publicar (el secreto `META_TOKEN`). Si pasa, hay que sacar un token nuevo con el paso 2 de arriba y pegarlo en GitHub → Settings → Secrets → `META_TOKEN`.
+- **Música en los Reels:** la música famosa de Instagram solo se puede poner desde la app. Los Reels se los preparamos sin música y usted los sube.
+- **Frases infinitas (opcional):** si crea la clave `ANTHROPIC_API_KEY` (paso 3), el programa inventa frases nuevas y comenta noticias. Sin la clave usa el banco de frases, que alcanza para todo diciembre y enero.
+- Revisar de vez en cuando el correo de GitHub por si avisa de algún error.
 
 ## Reglas de contenido (para no tener problemas con Instagram)
 Nada sexual, violento, de drogas, odio, política ni burlas a víctimas o tragedias. Las noticias pasan por un filtro de palabras prohibidas y la IA tiene orden de saltar cualquier noticia triste o polémica.

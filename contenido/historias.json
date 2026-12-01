@@ -1,76 +1,420 @@
 {
-  "curiosidad": [
-    {"titulo": "El primer metro", "texto": "El Metro de Medellín empezó a funcionar en 1995 y fue el primer metro de Colombia.", "detalle": "Por eso el paisa le tiene tanto cariño: lo cuidamos como si fuera de la casa."},
-    {"titulo": "Teleférico pa' la casa", "texto": "El Metrocable, inaugurado en 2004, fue de los primeros teleféricos del mundo integrados a un sistema de transporte masivo.", "detalle": "Lo que en otros lados es paseo turístico, acá es la ruta para llegar al trabajo."},
-    {"titulo": "Feria con historia", "texto": "La Feria de las Flores se celebra desde 1957 y su evento estrella es el Desfile de Silleteros.", "detalle": "Más de 60 años de flores, música y orgullo paisa."},
-    {"titulo": "Fuerza silletera", "texto": "Los silleteros cargan en la espalda silletas de flores que pueden pesar varias decenas de kilos.", "detalle": "Y uno quejándose por subir el mercado por la escala."},
-    {"titulo": "Plaza Botero", "texto": "La Plaza Botero tiene 23 esculturas que el maestro Fernando Botero donó a su ciudad.", "detalle": "Botero nació en Medellín en 1932 y regaló parte de su obra para que todo el mundo la disfrutara gratis."},
-    {"titulo": "Eterna primavera", "texto": "A Medellín le dicen \"la ciudad de la eterna primavera\" por su clima templado casi todo el año.", "detalle": "Eterna primavera... con aguacero de 3 de la tarde incluido."},
-    {"titulo": "Un valle entre montañas", "texto": "Medellín está en el Valle de Aburrá, y el río Medellín lo atraviesa de sur a norte.", "detalle": "Por eso, para donde uno mire, hay montaña."},
-    {"titulo": "Escaleras en la loma", "texto": "Las escaleras eléctricas al aire libre de la Comuna 13 se inauguraron en 2011.", "detalle": "Hoy son uno de los lugares más visitados por turistas de todo el mundo."},
-    {"titulo": "Pueblito en el cerro", "texto": "El Pueblito Paisa es una réplica de un pueblo antioqueño tradicional, en la cima del cerro Nutibara.", "detalle": "Iglesia, plaza, barbería y una vista de toda la ciudad."},
-    {"titulo": "Un puente de película", "texto": "El Puente de Occidente, en Santa Fe de Antioquia, fue diseñado por José María Villa y terminado en 1895.", "detalle": "En su época fue de los puentes colgantes más largos de América."},
-    {"titulo": "Casas de colores", "texto": "Guatapé es famoso por sus zócalos: relieves de colores en la parte baja de las fachadas.", "detalle": "Cada zócalo cuenta algo de la familia o del oficio de quien vive ahí."},
-    {"titulo": "Cerámica a mano", "texto": "El Carmen de Viboral es reconocido por su cerámica pintada a mano con flores de colores.", "detalle": "Cada pieza es única: nadie la pinta dos veces igual."},
-    {"titulo": "La primera santa", "texto": "Santa Laura Montoya, primera santa colombiana, nació en Jericó, Antioquia. Fue canonizada en 2013.", "detalle": "Dedicó su vida a la educación y al acompañamiento de comunidades indígenas."},
-    {"titulo": "Arví en Metrocable", "texto": "Al Parque Arví, en el corregimiento de Santa Elena, se puede llegar en Metrocable.", "detalle": "Bosque, senderos y aire fresco a pocos minutos de la ciudad."},
-    {"titulo": "Cuna de silleteros", "texto": "Santa Elena, corregimiento de Medellín, es la cuna de la tradición silletera.", "detalle": "De allá bajan las flores que se roban el show en agosto."},
-    {"titulo": "Un palacio de ajedrez", "texto": "El Palacio de la Cultura Rafael Uribe Uribe, en el centro, fue diseñado por el arquitecto belga Agustín Goovaerts.", "detalle": "Su fachada de cuadros blancos y negros es inconfundible."},
-    {"titulo": "Catedral de ladrillo", "texto": "La Catedral Metropolitana, en el parque de Bolívar, es una de las iglesias de ladrillo más grandes del mundo.", "detalle": "Una obra gigante que tomó décadas en construirse."},
-    {"titulo": "Ciudad innovadora", "texto": "En 2013 Medellín fue elegida la ciudad más innovadora del mundo en un concurso internacional.", "detalle": "Metrocables, escaleras eléctricas y bibliotecas parque fueron parte de la razón."},
-    {"titulo": "Villa desde 1675", "texto": "Medellín recibió el título de villa en 1675, con el nombre de Villa de Nuestra Señora de la Candelaria de Medellín.", "detalle": "Por eso la Virgen de la Candelaria es la patrona de la ciudad."},
-    {"titulo": "Nombre español", "texto": "El nombre de Medellín viene de un pueblo de Extremadura, en España.", "detalle": "Allá también existe un Medellín, pero sin bandeja paisa."},
-    {"titulo": "Museo con historia", "texto": "El Museo de Antioquia, fundado en 1881, es uno de los museos más antiguos de Colombia.", "detalle": "Queda junto a la Plaza Botero y guarda gran parte de la obra del maestro."},
-    {"titulo": "El carriel", "texto": "El carriel es el bolso de cuero del arriero antioqueño, famoso por sus muchos bolsillos.", "detalle": "Dicen que en un carriel cabía todo: plata, papeles, una vela y hasta la foto de la novia."},
-    {"titulo": "Los arrieros", "texto": "Los arrieros llevaban mercancía en mulas por caminos de herradura que conectaban pueblos de Antioquia.", "detalle": "Gracias a ellos se movían el café, la comida y las noticias por las montañas."},
-    {"titulo": "Orquideorama", "texto": "El Jardín Botánico de Medellín tiene el Orquideorama, una estructura de madera que parece un bosque de flores gigantes.", "detalle": "Entrada libre y un plan perfecto para un domingo."},
-    {"titulo": "Cerro El Volador", "texto": "El cerro El Volador es un parque natural en plena ciudad y tiene vestigios arqueológicos de pueblos antiguos.", "detalle": "Desde arriba se ve casi todo el valle."},
-    {"titulo": "Donde nace el río", "texto": "El río Medellín nace en el Alto de San Miguel, en el municipio de Caldas, Antioquia.", "detalle": "Allá arriba es agua limpia y bosque de niebla."},
-    {"titulo": "Tranvía de Ayacucho", "texto": "El tranvía de Ayacucho funciona desde 2016 y sube hacia el centro oriente de la ciudad.", "detalle": "Junto con los Metrocables conecta barrios de la ladera."},
-    {"titulo": "Alumbrados de tradición", "texto": "Los alumbrados navideños de Medellín son una tradición de más de medio siglo.", "detalle": "Cada diciembre millones de personas salen a verlos."}
-  ],
-  "leyenda": [
-    {"titulo": "La Madremonte", "texto": "Mujer cubierta de musgo y hojas, con sombrero de ramas. Dicen que castiga a quienes maltratan el monte o se adueñan de tierra ajena.", "detalle": "Cuentan que su llegada se anuncia con tormentas y ríos crecidos."},
-    {"titulo": "La Patasola", "texto": "Mujer de una sola pierna que vive en lo profundo del monte y asusta a cazadores y leñadores que se internan de noche.", "detalle": "Los abuelos decían que por eso no se anda solo por el monte."},
-    {"titulo": "El Hojarasquín del Monte", "texto": "Ser cubierto de hojas y musgo que protege los bosques y los animales. Al que tala sin necesidad, lo hace perder en el camino.", "detalle": "Es de las leyendas más ecologistas que tenemos."},
-    {"titulo": "La Llorona", "texto": "Mujer que recorre ríos y quebradas en las noches llorando por sus hijos. Dicen que su lamento se oye cerca del agua.", "detalle": "Una de las leyendas más conocidas de toda Latinoamérica, con versión paisa incluida."},
-    {"titulo": "El Mohán", "texto": "Ser peludo y travieso que vive en cuevas junto a los ríos. Les hace bromas a los pescadores y les esconde los anzuelos.", "detalle": "Dicen que toca el tiple en las noches de luna."},
-    {"titulo": "El Sombrerón", "texto": "Jinete de sombrero enorme que aparece en caminos oscuros persiguiendo a los parranderos y a los que buscan pelea.", "detalle": "Los abuelos lo usaban de excusa para que uno llegara temprano a la casa."},
-    {"titulo": "La Candileja", "texto": "Bola de fuego que persigue por los caminos a los que andan de noche haciendo maldades.", "detalle": "Si la ve, dicen que lo mejor es rezar y no mirarla."},
-    {"titulo": "El Duende", "texto": "Personaje pequeño y travieso que esconde cosas en la casa y les hace trencitas a las crines de los caballos.", "detalle": "Cuando no encuentra las llaves, ya sabe a quién echarle la culpa."},
-    {"titulo": "La Muelona", "texto": "Mujer de dientes enormes que, según la leyenda, les sale a los hombres que andan de parranda hasta muy tarde.", "detalle": "Otra leyenda con el mismo mensaje: llegue temprano a la casa."},
-    {"titulo": "El Ánima Sola", "texto": "Alma en pena que pide oraciones. En muchos pueblos antioqueños todavía se le reza en las noches.", "detalle": "Hace parte de la religiosidad popular de nuestros abuelos."},
-    {"titulo": "El cura sin cabeza", "texto": "Aparición de un sacerdote sin cabeza que camina por los caminos de los pueblos en noches sin luna.", "detalle": "Una historia que se contaba alrededor del fogón para asustar a los niños."},
-    {"titulo": "La mula de tres patas", "texto": "En noches oscuras dicen que se oye galopar por las calles del pueblo una mula... con solo tres patas.", "detalle": "Nadie la ha visto, pero todo el mundo la ha oído."},
-    {"titulo": "El Gritón", "texto": "Espíritu del monte que grita de noche. Si uno le responde, el grito se oye cada vez más cerca.", "detalle": "Moraleja de abuela: en el monte no se le contesta a nadie."}
-  ],
-  "barrio": [
-    {"titulo": "Prado Centro", "texto": "Barrio de casonas republicanas de inicios del siglo XX, donde vivieron familias adineradas de la ciudad.", "detalle": "Hoy es patrimonio y sus casas se usan para teatro, cultura y fundaciones."},
-    {"titulo": "Laureles", "texto": "Laureles es famoso por sus calles circulares, un diseño urbano en el que participó el maestro Pedro Nel Gómez.", "detalle": "Por eso uno se pierde dando vueltas por las circulares."},
-    {"titulo": "Manrique", "texto": "Manrique es uno de los barrios más tangueros de Medellín. Allí está la Casa Gardeliana.", "detalle": "En sus esquinas el tango sigue sonando como en los tiempos de los abuelos."},
-    {"titulo": "Buenos Aires", "texto": "Buenos Aires es uno de los barrios más antiguos de la ciudad, sobre la vieja calle Ayacucho por donde hoy pasa el tranvía.", "detalle": "Casas viejas, iglesias y mucha historia de la Medellín de antes."},
-    {"titulo": "Guayaquil", "texto": "Guayaquil fue el gran centro comercial y de transporte de Medellín, junto a la antigua estación del Ferrocarril de Antioquia.", "detalle": "Ahí llegaban arrieros, viajeros y mercancías de todo el departamento."},
-    {"titulo": "El Poblado", "texto": "En la zona del parque El Poblado se estableció en 1616 el poblado de San Lorenzo de Aburrá, uno de los primeros asentamientos del valle.", "detalle": "De ahí viene el nombre del barrio."},
-    {"titulo": "Comuna 13", "texto": "La Comuna 13 se transformó con escaleras eléctricas, grafitis y hip hop, y hoy recibe visitantes de todo el mundo.", "detalle": "Sus muros cuentan historias de resistencia, arte y esperanza."},
-    {"titulo": "Belén", "texto": "Antes de ser parte de la ciudad, Belén era un caserío con su propia plaza e iglesia.", "detalle": "Hoy es una de las comunas más grandes de Medellín y todavía conserva su parque tradicional."},
-    {"titulo": "Aranjuez", "texto": "En Aranjuez está la Casa Museo Pedro Nel Gómez, donde vivió y pintó el maestro.", "detalle": "Sus murales están por toda la casa, hasta en el techo."},
-    {"titulo": "Moravia", "texto": "Moravia pasó de ser un antiguo basurero a tener jardines y un centro cultural diseñado por el arquitecto Rogelio Salmona.", "detalle": "Un ejemplo de cómo un barrio se reinventa."},
-    {"titulo": "Carlos E. Restrepo", "texto": "Barrio de bloques de ladrillo y zonas verdes, vecino de la Biblioteca Pública Piloto y de la Universidad Nacional.", "detalle": "Estudiantes, artistas y tardes de parque."}
-  ],
-  "pueblo": [
-    {"titulo": "Jardín", "texto": "Jardín tiene un parque principal lleno de flores, balcones de colores y una basílica de piedra.", "detalle": "Para muchos, uno de los pueblos más bonitos de Colombia."},
-    {"titulo": "Jericó", "texto": "Jericó es la tierra de Santa Laura Montoya y es famoso por la fabricación de carrieles.", "detalle": "Casas coloniales, café y montaña por todos lados."},
-    {"titulo": "Guatapé", "texto": "Guatapé es conocido por sus zócalos de colores y por estar al lado de la Piedra del Peñol.", "detalle": "La discusión eterna: ¿la piedra es de Guatapé o de El Peñol?"},
-    {"titulo": "Santa Fe de Antioquia", "texto": "Fue la primera capital de Antioquia y conserva calles empedradas y casas coloniales.", "detalle": "Calor, dulce de tamarindo y el Puente de Occidente."},
-    {"titulo": "El Carmen de Viboral", "texto": "Pueblo del oriente antioqueño reconocido por su cerámica pintada a mano.", "detalle": "Un plato de El Carmen en la casa es casi herencia familiar."},
-    {"titulo": "Marinilla", "texto": "Marinilla es reconocida por sus artesanos que fabrican guitarras y otros instrumentos de cuerda.", "detalle": "Un pueblo donde la madera suena."},
-    {"titulo": "Támesis", "texto": "En Támesis hay petroglifos: piedras talladas por pueblos indígenas hace cientos de años.", "detalle": "Un museo al aire libre entre cafetales."},
-    {"titulo": "Concepción", "texto": "Concepción, en el oriente, es la tierra natal del general José María Córdova y conserva sus casas de tapia.", "detalle": "Un pueblo pequeño con mucha historia."},
-    {"titulo": "Rionegro", "texto": "En Rionegro se firmó la Constitución de 1863, una de las más importantes en la historia del país.", "detalle": "Hoy también es la puerta de entrada de quienes llegan en avión a Antioquia."},
-    {"titulo": "Andes", "texto": "Andes, en el suroeste, es uno de los municipios cafeteros más importantes de Antioquia.", "detalle": "Un tinto en el parque de Andes sabe distinto."},
-    {"titulo": "El Retiro", "texto": "El Retiro es famoso por sus artesanos de la madera y la fabricación de muebles tallados.", "detalle": "Clima frío, buenos postres y mucha tradición."},
-    {"titulo": "La Ceja", "texto": "La Ceja, en el oriente antioqueño, es conocida por sus cultivos de flores.", "detalle": "Muchas de las flores que viajan por el mundo salen de allí."},
-    {"titulo": "Barbosa", "texto": "Barbosa, al norte del Valle de Aburrá, es conocido por sus cultivos de piña.", "detalle": "Si va, pruebe la piña recién bajada del cultivo."},
-    {"titulo": "Caldas, Antioquia", "texto": "En Caldas, en el Alto de San Miguel, nace el río Medellín.", "detalle": "Es la puerta sur del Valle de Aburrá."}
-  ]
+ "curiosidad": [
+  {
+   "titulo": "El primer metro",
+   "texto": "El Metro de Medellín empezó a funcionar en 1995 y fue el primer metro de Colombia.",
+   "detalle": "Por eso el paisa le tiene tanto cariño: lo cuidamos como si fuera de la casa."
+  },
+  {
+   "titulo": "Teleférico pa' la casa",
+   "texto": "El Metrocable, inaugurado en 2004, fue de los primeros teleféricos del mundo integrados a un sistema de transporte masivo.",
+   "detalle": "Lo que en otros lados es paseo turístico, acá es la ruta para llegar al trabajo."
+  },
+  {
+   "titulo": "Feria con historia",
+   "texto": "La Feria de las Flores se celebra desde 1957 y su evento estrella es el Desfile de Silleteros.",
+   "detalle": "Más de 60 años de flores, música y orgullo paisa."
+  },
+  {
+   "titulo": "Fuerza silletera",
+   "texto": "Los silleteros cargan en la espalda silletas de flores que pueden pesar varias decenas de kilos.",
+   "detalle": "Y uno quejándose por subir el mercado por la escala."
+  },
+  {
+   "titulo": "Plaza Botero",
+   "texto": "La Plaza Botero tiene 23 esculturas que el maestro Fernando Botero donó a su ciudad.",
+   "detalle": "Botero nació en Medellín en 1932 y regaló parte de su obra para que todo el mundo la disfrutara gratis."
+  },
+  {
+   "titulo": "Eterna primavera",
+   "texto": "A Medellín le dicen \"la ciudad de la eterna primavera\" por su clima templado casi todo el año.",
+   "detalle": "Eterna primavera... con aguacero de 3 de la tarde incluido."
+  },
+  {
+   "titulo": "Un valle entre montañas",
+   "texto": "Medellín está en el Valle de Aburrá, y el río Medellín lo atraviesa de sur a norte.",
+   "detalle": "Por eso, para donde uno mire, hay montaña."
+  },
+  {
+   "titulo": "Escaleras en la loma",
+   "texto": "Las escaleras eléctricas al aire libre de la Comuna 13 se inauguraron en 2011.",
+   "detalle": "Hoy son uno de los lugares más visitados por turistas de todo el mundo."
+  },
+  {
+   "titulo": "Pueblito en el cerro",
+   "texto": "El Pueblito Paisa es una réplica de un pueblo antioqueño tradicional, en la cima del cerro Nutibara.",
+   "detalle": "Iglesia, plaza, barbería y una vista de toda la ciudad."
+  },
+  {
+   "titulo": "Un puente de película",
+   "texto": "El Puente de Occidente, en Santa Fe de Antioquia, fue diseñado por José María Villa y terminado en 1895.",
+   "detalle": "En su época fue de los puentes colgantes más largos de América."
+  },
+  {
+   "titulo": "Casas de colores",
+   "texto": "Guatapé es famoso por sus zócalos: relieves de colores en la parte baja de las fachadas.",
+   "detalle": "Cada zócalo cuenta algo de la familia o del oficio de quien vive ahí."
+  },
+  {
+   "titulo": "Cerámica a mano",
+   "texto": "El Carmen de Viboral es reconocido por su cerámica pintada a mano con flores de colores.",
+   "detalle": "Cada pieza es única: nadie la pinta dos veces igual."
+  },
+  {
+   "titulo": "La primera santa",
+   "texto": "Santa Laura Montoya, primera santa colombiana, nació en Jericó, Antioquia. Fue canonizada en 2013.",
+   "detalle": "Dedicó su vida a la educación y al acompañamiento de comunidades indígenas."
+  },
+  {
+   "titulo": "Arví en Metrocable",
+   "texto": "Al Parque Arví, en el corregimiento de Santa Elena, se puede llegar en Metrocable.",
+   "detalle": "Bosque, senderos y aire fresco a pocos minutos de la ciudad."
+  },
+  {
+   "titulo": "Cuna de silleteros",
+   "texto": "Santa Elena, corregimiento de Medellín, es la cuna de la tradición silletera.",
+   "detalle": "De allá bajan las flores que se roban el show en agosto."
+  },
+  {
+   "titulo": "Un palacio de ajedrez",
+   "texto": "El Palacio de la Cultura Rafael Uribe Uribe, en el centro, fue diseñado por el arquitecto belga Agustín Goovaerts.",
+   "detalle": "Su fachada de cuadros blancos y negros es inconfundible."
+  },
+  {
+   "titulo": "Catedral de ladrillo",
+   "texto": "La Catedral Metropolitana, en el parque de Bolívar, es una de las iglesias de ladrillo más grandes del mundo.",
+   "detalle": "Una obra gigante que tomó décadas en construirse."
+  },
+  {
+   "titulo": "Ciudad innovadora",
+   "texto": "En 2013 Medellín fue elegida la ciudad más innovadora del mundo en un concurso internacional.",
+   "detalle": "Metrocables, escaleras eléctricas y bibliotecas parque fueron parte de la razón."
+  },
+  {
+   "titulo": "Villa desde 1675",
+   "texto": "Medellín recibió el título de villa en 1675, con el nombre de Villa de Nuestra Señora de la Candelaria de Medellín.",
+   "detalle": "Por eso la Virgen de la Candelaria es la patrona de la ciudad."
+  },
+  {
+   "titulo": "Nombre español",
+   "texto": "El nombre de Medellín viene de un pueblo de Extremadura, en España.",
+   "detalle": "Allá también existe un Medellín, pero sin bandeja paisa."
+  },
+  {
+   "titulo": "Museo con historia",
+   "texto": "El Museo de Antioquia, fundado en 1881, es uno de los museos más antiguos de Colombia.",
+   "detalle": "Queda junto a la Plaza Botero y guarda gran parte de la obra del maestro."
+  },
+  {
+   "titulo": "El carriel",
+   "texto": "El carriel es el bolso de cuero del arriero antioqueño, famoso por sus muchos bolsillos.",
+   "detalle": "Dicen que en un carriel cabía todo: plata, papeles, una vela y hasta la foto de la novia."
+  },
+  {
+   "titulo": "Los arrieros",
+   "texto": "Los arrieros llevaban mercancía en mulas por caminos de herradura que conectaban pueblos de Antioquia.",
+   "detalle": "Gracias a ellos se movían el café, la comida y las noticias por las montañas."
+  },
+  {
+   "titulo": "Orquideorama",
+   "texto": "El Jardín Botánico de Medellín tiene el Orquideorama, una estructura de madera que parece un bosque de flores gigantes.",
+   "detalle": "Entrada libre y un plan perfecto para un domingo."
+  },
+  {
+   "titulo": "Cerro El Volador",
+   "texto": "El cerro El Volador es un parque natural en plena ciudad y tiene vestigios arqueológicos de pueblos antiguos.",
+   "detalle": "Desde arriba se ve casi todo el valle."
+  },
+  {
+   "titulo": "Donde nace el río",
+   "texto": "El río Medellín nace en el Alto de San Miguel, en el municipio de Caldas, Antioquia.",
+   "detalle": "Allá arriba es agua limpia y bosque de niebla."
+  },
+  {
+   "titulo": "Tranvía de Ayacucho",
+   "texto": "El tranvía de Ayacucho funciona desde 2016 y sube hacia el centro oriente de la ciudad.",
+   "detalle": "Junto con los Metrocables conecta barrios de la ladera."
+  },
+  {
+   "titulo": "Alumbrados de tradición",
+   "texto": "Los alumbrados navideños de Medellín son una tradición de más de medio siglo.",
+   "detalle": "Cada diciembre millones de personas salen a verlos."
+  },
+  {
+   "titulo": "¿Por qué velitas el 7?",
+   "texto": "La noche del 7 de diciembre se celebra la víspera de la Inmaculada Concepción, el dogma que el papa Pío IX proclamó el 8 de diciembre de 1854.",
+   "detalle": "Por eso las velitas se prenden la noche del 7: es para recibir el 8 alumbrando.",
+   "meses": [
+    12
+   ]
+  },
+  {
+   "titulo": "¿Quién escribió la novena?",
+   "texto": "La novena de aguinaldos la escribió en el siglo XVIII fray Fernando de Jesús Larrea, un franciscano nacido en Quito.",
+   "detalle": "Los gozos que cantamos todos los años los agregó después la escritora bogotana Bertilda Samper.",
+   "meses": [
+    12
+   ]
+  },
+  {
+   "titulo": "Los aguinaldos",
+   "texto": "Los aguinaldos son juegos de diciembre que se pactan entre amigos o parejas: pajita en boca, dar y no recibir, tres pies, sí y no, y la estatua.",
+   "detalle": "El que pierde paga con un regalo. Más de un noviazgo arrancó por una pajita en boca.",
+   "meses": [
+    12
+   ]
+  },
+  {
+   "titulo": "La natilla",
+   "texto": "La natilla colombiana se hace con leche, panela, canela y fécula de maíz, y se revuelve sin parar hasta que cuaja.",
+   "detalle": "Por eso en toda casa paisa hay alguien castigado con la paleta de revolver.",
+   "meses": [
+    12
+   ]
+  },
+  {
+   "titulo": "El pesebre más viejo",
+   "texto": "La tradición del pesebre se le atribuye a San Francisco de Asís, que armó uno con personas y animales en Greccio, Italia, en 1223.",
+   "detalle": "Ocho siglos después, acá seguimos poniendo la vaca más pequeña que las ovejas.",
+   "meses": [
+    12
+   ]
+  },
+  {
+   "titulo": "Las doce uvas",
+   "texto": "La costumbre de comer doce uvas a medianoche del 31 llegó de España, donde se volvió popular a comienzos del siglo XX.",
+   "detalle": "Una por cada campanada y un deseo por cada uva. El reto es no atorarse.",
+   "meses": [
+    12
+   ]
+  },
+  {
+   "titulo": "Agüeros del 31",
+   "texto": "Entre los agüeros más comunes del 31 en Colombia están comer doce uvas, darle la vuelta a la cuadra con una maleta, tener lentejas en el bolsillo y estrenar ropa interior amarilla.",
+   "detalle": "Nadie sabe si funcionan, pero nadie se arriesga a no hacerlos.",
+   "meses": [
+    12
+   ]
+  },
+  {
+   "titulo": "El año viejo",
+   "texto": "En muchos pueblos de Colombia se arma un muñeco de año viejo con ropa usada y relleno, para despedir el año que se va.",
+   "detalle": "Cada barrio le pone la cara de alguien. Y siempre hay discusión de a quién se parece.",
+   "meses": [
+    12
+   ]
+  },
+  {
+   "titulo": "Los alumbrados",
+   "texto": "Los alumbrados navideños de Medellín los monta EPM cada año con una temática distinta, y recorren el río y varios parques de la ciudad.",
+   "detalle": "Es plan de toda la familia: caminar, tomar fotos y comer en todos los toldos.",
+   "meses": [
+    12
+   ]
+  },
+  {
+   "titulo": "El buñuelo",
+   "texto": "El buñuelo colombiano se hace con queso costeño rallado y almidón o fécula, y se fríe en aceite no tan caliente para que se infle y quede redondo.",
+   "detalle": "Si el aceite está muy caliente, se revienta. Y ahí sí se arma la tragedia navideña.",
+   "meses": [
+    12
+   ]
+  }
+ ],
+ "leyenda": [
+  {
+   "titulo": "La Madremonte",
+   "texto": "Mujer cubierta de musgo y hojas, con sombrero de ramas. Dicen que castiga a quienes maltratan el monte o se adueñan de tierra ajena.",
+   "detalle": "Cuentan que su llegada se anuncia con tormentas y ríos crecidos."
+  },
+  {
+   "titulo": "La Patasola",
+   "texto": "Mujer de una sola pierna que vive en lo profundo del monte y asusta a cazadores y leñadores que se internan de noche.",
+   "detalle": "Los abuelos decían que por eso no se anda solo por el monte."
+  },
+  {
+   "titulo": "El Hojarasquín del Monte",
+   "texto": "Ser cubierto de hojas y musgo que protege los bosques y los animales. Al que tala sin necesidad, lo hace perder en el camino.",
+   "detalle": "Es de las leyendas más ecologistas que tenemos."
+  },
+  {
+   "titulo": "La Llorona",
+   "texto": "Mujer que recorre ríos y quebradas en las noches llorando por sus hijos. Dicen que su lamento se oye cerca del agua.",
+   "detalle": "Una de las leyendas más conocidas de toda Latinoamérica, con versión paisa incluida."
+  },
+  {
+   "titulo": "El Mohán",
+   "texto": "Ser peludo y travieso que vive en cuevas junto a los ríos. Les hace bromas a los pescadores y les esconde los anzuelos.",
+   "detalle": "Dicen que toca el tiple en las noches de luna."
+  },
+  {
+   "titulo": "El Sombrerón",
+   "texto": "Jinete de sombrero enorme que aparece en caminos oscuros persiguiendo a los parranderos y a los que buscan pelea.",
+   "detalle": "Los abuelos lo usaban de excusa para que uno llegara temprano a la casa."
+  },
+  {
+   "titulo": "La Candileja",
+   "texto": "Bola de fuego que persigue por los caminos a los que andan de noche haciendo maldades.",
+   "detalle": "Si la ve, dicen que lo mejor es rezar y no mirarla."
+  },
+  {
+   "titulo": "El Duende",
+   "texto": "Personaje pequeño y travieso que esconde cosas en la casa y les hace trencitas a las crines de los caballos.",
+   "detalle": "Cuando no encuentra las llaves, ya sabe a quién echarle la culpa."
+  },
+  {
+   "titulo": "La Muelona",
+   "texto": "Mujer de dientes enormes que, según la leyenda, les sale a los hombres que andan de parranda hasta muy tarde.",
+   "detalle": "Otra leyenda con el mismo mensaje: llegue temprano a la casa."
+  },
+  {
+   "titulo": "El Ánima Sola",
+   "texto": "Alma en pena que pide oraciones. En muchos pueblos antioqueños todavía se le reza en las noches.",
+   "detalle": "Hace parte de la religiosidad popular de nuestros abuelos."
+  },
+  {
+   "titulo": "El cura sin cabeza",
+   "texto": "Aparición de un sacerdote sin cabeza que camina por los caminos de los pueblos en noches sin luna.",
+   "detalle": "Una historia que se contaba alrededor del fogón para asustar a los niños."
+  },
+  {
+   "titulo": "La mula de tres patas",
+   "texto": "En noches oscuras dicen que se oye galopar por las calles del pueblo una mula... con solo tres patas.",
+   "detalle": "Nadie la ha visto, pero todo el mundo la ha oído."
+  },
+  {
+   "titulo": "El Gritón",
+   "texto": "Espíritu del monte que grita de noche. Si uno le responde, el grito se oye cada vez más cerca.",
+   "detalle": "Moraleja de abuela: en el monte no se le contesta a nadie."
+  }
+ ],
+ "barrio": [
+  {
+   "titulo": "Prado Centro",
+   "texto": "Barrio de casonas republicanas de inicios del siglo XX, donde vivieron familias adineradas de la ciudad.",
+   "detalle": "Hoy es patrimonio y sus casas se usan para teatro, cultura y fundaciones."
+  },
+  {
+   "titulo": "Laureles",
+   "texto": "Laureles es famoso por sus calles circulares, un diseño urbano en el que participó el maestro Pedro Nel Gómez.",
+   "detalle": "Por eso uno se pierde dando vueltas por las circulares."
+  },
+  {
+   "titulo": "Manrique",
+   "texto": "Manrique es uno de los barrios más tangueros de Medellín. Allí está la Casa Gardeliana.",
+   "detalle": "En sus esquinas el tango sigue sonando como en los tiempos de los abuelos."
+  },
+  {
+   "titulo": "Buenos Aires",
+   "texto": "Buenos Aires es uno de los barrios más antiguos de la ciudad, sobre la vieja calle Ayacucho por donde hoy pasa el tranvía.",
+   "detalle": "Casas viejas, iglesias y mucha historia de la Medellín de antes."
+  },
+  {
+   "titulo": "Guayaquil",
+   "texto": "Guayaquil fue el gran centro comercial y de transporte de Medellín, junto a la antigua estación del Ferrocarril de Antioquia.",
+   "detalle": "Ahí llegaban arrieros, viajeros y mercancías de todo el departamento."
+  },
+  {
+   "titulo": "El Poblado",
+   "texto": "En la zona del parque El Poblado se estableció en 1616 el poblado de San Lorenzo de Aburrá, uno de los primeros asentamientos del valle.",
+   "detalle": "De ahí viene el nombre del barrio."
+  },
+  {
+   "titulo": "Comuna 13",
+   "texto": "La Comuna 13 se transformó con escaleras eléctricas, grafitis y hip hop, y hoy recibe visitantes de todo el mundo.",
+   "detalle": "Sus muros cuentan historias de resistencia, arte y esperanza."
+  },
+  {
+   "titulo": "Belén",
+   "texto": "Antes de ser parte de la ciudad, Belén era un caserío con su propia plaza e iglesia.",
+   "detalle": "Hoy es una de las comunas más grandes de Medellín y todavía conserva su parque tradicional."
+  },
+  {
+   "titulo": "Aranjuez",
+   "texto": "En Aranjuez está la Casa Museo Pedro Nel Gómez, donde vivió y pintó el maestro.",
+   "detalle": "Sus murales están por toda la casa, hasta en el techo."
+  },
+  {
+   "titulo": "Moravia",
+   "texto": "Moravia pasó de ser un antiguo basurero a tener jardines y un centro cultural diseñado por el arquitecto Rogelio Salmona.",
+   "detalle": "Un ejemplo de cómo un barrio se reinventa."
+  },
+  {
+   "titulo": "Carlos E. Restrepo",
+   "texto": "Barrio de bloques de ladrillo y zonas verdes, vecino de la Biblioteca Pública Piloto y de la Universidad Nacional.",
+   "detalle": "Estudiantes, artistas y tardes de parque."
+  }
+ ],
+ "pueblo": [
+  {
+   "titulo": "Jardín",
+   "texto": "Jardín tiene un parque principal lleno de flores, balcones de colores y una basílica de piedra.",
+   "detalle": "Para muchos, uno de los pueblos más bonitos de Colombia."
+  },
+  {
+   "titulo": "Jericó",
+   "texto": "Jericó es la tierra de Santa Laura Montoya y es famoso por la fabricación de carrieles.",
+   "detalle": "Casas coloniales, café y montaña por todos lados."
+  },
+  {
+   "titulo": "Guatapé",
+   "texto": "Guatapé es conocido por sus zócalos de colores y por estar al lado de la Piedra del Peñol.",
+   "detalle": "La discusión eterna: ¿la piedra es de Guatapé o de El Peñol?"
+  },
+  {
+   "titulo": "Santa Fe de Antioquia",
+   "texto": "Fue la primera capital de Antioquia y conserva calles empedradas y casas coloniales.",
+   "detalle": "Calor, dulce de tamarindo y el Puente de Occidente."
+  },
+  {
+   "titulo": "El Carmen de Viboral",
+   "texto": "Pueblo del oriente antioqueño reconocido por su cerámica pintada a mano.",
+   "detalle": "Un plato de El Carmen en la casa es casi herencia familiar."
+  },
+  {
+   "titulo": "Marinilla",
+   "texto": "Marinilla es reconocida por sus artesanos que fabrican guitarras y otros instrumentos de cuerda.",
+   "detalle": "Un pueblo donde la madera suena."
+  },
+  {
+   "titulo": "Támesis",
+   "texto": "En Támesis hay petroglifos: piedras talladas por pueblos indígenas hace cientos de años.",
+   "detalle": "Un museo al aire libre entre cafetales."
+  },
+  {
+   "titulo": "Concepción",
+   "texto": "Concepción, en el oriente, es la tierra natal del general José María Córdova y conserva sus casas de tapia.",
+   "detalle": "Un pueblo pequeño con mucha historia."
+  },
+  {
+   "titulo": "Rionegro",
+   "texto": "En Rionegro se firmó la Constitución de 1863, una de las más importantes en la historia del país.",
+   "detalle": "Hoy también es la puerta de entrada de quienes llegan en avión a Antioquia."
+  },
+  {
+   "titulo": "Andes",
+   "texto": "Andes, en el suroeste, es uno de los municipios cafeteros más importantes de Antioquia.",
+   "detalle": "Un tinto en el parque de Andes sabe distinto."
+  },
+  {
+   "titulo": "El Retiro",
+   "texto": "El Retiro es famoso por sus artesanos de la madera y la fabricación de muebles tallados.",
+   "detalle": "Clima frío, buenos postres y mucha tradición."
+  },
+  {
+   "titulo": "La Ceja",
+   "texto": "La Ceja, en el oriente antioqueño, es conocida por sus cultivos de flores.",
+   "detalle": "Muchas de las flores que viajan por el mundo salen de allí."
+  },
+  {
+   "titulo": "Barbosa",
+   "texto": "Barbosa, al norte del Valle de Aburrá, es conocido por sus cultivos de piña.",
+   "detalle": "Si va, pruebe la piña recién bajada del cultivo."
+  },
+  {
+   "titulo": "Caldas, Antioquia",
+   "texto": "En Caldas, en el Alto de San Miguel, nace el río Medellín.",
+   "detalle": "Es la puerta sur del Valle de Aburrá."
+  }
+ ]
 }
