@@ -329,5 +329,24 @@
    "instagram": "18168243109493550",
    "facebook": "1474540954643962"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "La prima de la empresa duró menos que el primer buñuelo de la tanda.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "la prima de la empresa duro menos que el primer bunuelo de la tanda",
+  "fecha": "2026-12-01",
+  "hora": "16:01",
+  "turno": "16",
+  "imagen": "publicadas/2026-12/20261201_160135_frase.jpg",
+  "ids": {
+   "instagram": "17992341060077782",
+   "facebook": "122100866961566771"
+  },
+  "historia": {
+   "instagram": "18124677986017861",
+   "facebook": "3622679381243125"
+  }
  }
 ]
