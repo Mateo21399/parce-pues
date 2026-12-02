@@ -368,5 +368,23 @@
    "instagram": "17917696950507904",
    "facebook": "1526821982667764"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "En Medellín los buses tienen nombre de barrio y personalidad propia.",
+  "origen": "banco",
+  "tema": "ciudad",
+  "clave": "en medellin los buses tienen nombre de barrio y personalidad propia",
+  "fecha": "2026-12-01",
+  "hora": "19:01",
+  "turno": "19",
+  "imagen": "publicadas/2026-12/20261201_190126_frase.jpg",
+  "ids": {
+   "instagram": "18089608286707749",
+   "facebook": "122100973269566771"
+  },
+  "historia": {
+   "facebook": "1719151129831976"
+  }
  }
 ]
