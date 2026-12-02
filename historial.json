@@ -446,5 +446,25 @@
    "instagram": "18112319231289355",
    "facebook": "29139988032336765"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Mi plan de hoy es no hacer nada, y voy muy adelantado.",
+  "origen": "idea de Mateo",
+  "idea": "@2026-12-02 12 Mi plan de hoy es no hacer nada, y voy muy adelantado.",
+  "hashtags": [],
+  "clave": "mi plan de hoy es no hacer nada y voy muy adelantado",
+  "fecha": "2026-12-02",
+  "hora": "12:01",
+  "turno": "12",
+  "imagen": "publicadas/2026-12/20261202_120135_frase.jpg",
+  "ids": {
+   "instagram": "18068772518535072",
+   "facebook": "122101628223566771"
+  },
+  "historia": {
+   "instagram": "18101061809399892",
+   "facebook": "3336946879825771"
+  }
  }
 ]

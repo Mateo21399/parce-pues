@@ -1,6 +1,5 @@
 # Escriba aquí sus ideas, una por línea. El programa las usa primero y las borra cuando las publica.
 # Ejemplo: el paisa que lleva tupper a todas las fiestas
-@2026-12-02 12 Mi plan de hoy es no hacer nada, y voy muy adelantado.
 @2026-12-02 16 Yo no estoy soltero, estoy en temporada de mantenimiento.
 @2026-12-02 18 Llegué a la edad en que el plan perfecto es estar en la casa antes de las 9.
 @2026-12-02 19 Me escribió "hola" después de 3 meses y yo ya pensando qué nos vamos a poner el 24.
