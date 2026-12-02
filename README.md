@@ -3,15 +3,14 @@
 Este programa crea y publica solo, en Instagram y Facebook:
 
 - **Frases** cortas de humor paisa (vida diaria, familia, amor, diciembre, el Metro, las lomas).
-- **Curiosidades**, **leyendas de Antioquia**, **historias de barrios** de Medellín y **pueblos** antioqueños.
+- (Desactivado por pedido de Mateo: curiosidades, leyendas, historias y noticias. La página es solo humor.)
 - **El clima del día** con humor (datos reales de Open-Meteo, gratis).
-- **Noticias ligeras** del día con un comentario gracioso (solo si se activa la IA; nunca tragedias, violencia ni política).
 
 Nunca repite: todo lo publicado queda anotado en `historial.json`.
 
 **Horario:** 6 publicaciones al día, a las 7 a. m., 10 a. m., 1 p. m., 4 p. m., 7 p. m. y 9 p. m. (hora Colombia). Cada publicación sale también como **historia** en Instagram y Facebook.
 
-**Diciembre:** el programa sabe qué fecha es. En diciembre saca más frases decembrinas, y en las fechas especiales usa frases de esa fecha: velitas (5 al 8), novenas (16 al 24), Nochebuena y Navidad (23 al 25), Día de los Inocentes (28) y fin de año (29 al 1 de enero). En el turno de la 1 p. m. salen curiosidades de diciembre (la novena, los aguinaldos, las doce uvas...).
+**Diciembre:** el programa sabe qué fecha es. En diciembre saca más frases decembrinas, y en las fechas especiales usa frases de esa fecha: velitas (5 al 8), novenas (16 al 24), Nochebuena y Navidad (23 al 25), Día de los Inocentes (28) y fin de año (29 al 1 de enero).
 
 **Lo único que usted hace:** borrar desde la app lo que no le guste, y escribir ideas en `ideas.txt`. El programa las usa primero.
 

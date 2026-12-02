@@ -277,7 +277,7 @@ def crear_contenido(tipo, config, hist, momento):
 def elegir_contenido(opciones, config, hist, momento):
     opciones = list(opciones)
     random.shuffle(opciones)
-    respaldo = ["frase", "curiosidad", "leyenda", "barrio", "pueblo"]
+    respaldo = ["frase", "clima"]  # solo humor (Mateo, 2 de diciembre)
     for tipo in opciones + [t for t in respaldo if t not in opciones]:
         pub = crear_contenido(tipo, config, hist, momento)
         if pub:

@@ -2,35 +2,25 @@
   "nombre_pagina": "Parce Pues",
   "usuario": "@parcepues",
   "zona_horaria": "America/Bogota",
-  "_horarios_ayuda": "Hora (formato 24h, hora Colombia) -> tipos posibles. Se elige uno al azar. Tipos: frase, clima, noticia, curiosidad, leyenda, barrio, pueblo. Para publicar mas o menos veces al dia, agregue o quite horas.",
+  "_horarios_ayuda": "Hora (formato 24h, hora Colombia) -> tipos posibles. Se elige uno al azar. Tipos de humor: frase, clima. (Existen también curiosidad, leyenda, barrio, pueblo y noticia, pero Mateo pidió solo humor.)",
   "horarios": {
     "7": [
       "clima",
       "frase"
     ],
     "10": [
-      "frase",
-      "curiosidad"
+      "frase"
     ],
     "13": [
-      "curiosidad",
-      "leyenda",
-      "barrio",
-      "pueblo"
+      "frase"
     ],
     "16": [
-      "frase",
-      "frase",
-      "noticia"
+      "frase"
     ],
     "19": [
-      "frase",
-      "frase",
-      "noticia"
+      "frase"
     ],
     "21": [
-      "frase",
-      "leyenda",
       "frase"
     ]
   },
