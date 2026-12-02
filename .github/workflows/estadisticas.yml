@@ -1,0 +1,33 @@
+name: Leer estadísticas (solo lectura)
+
+on:
+  push:
+    branches: [claude/project-thread-i1tafd]
+    paths: [extras/estadisticas.py, .github/workflows/estadisticas.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  leer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - name: Leer estadísticas
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python extras/estadisticas.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: estadisticas
+          path: salida/estadisticas.json
+          retention-days: 3
