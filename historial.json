@@ -466,5 +466,24 @@
    "instagram": "18101061809399892",
    "facebook": "3336946879825771"
   }
+ },
+ {
+  "tipo": "pueblo",
+  "titulo": "Rionegro",
+  "texto": "En Rionegro se firmó la Constitución de 1863, una de las más importantes en la historia del país.",
+  "origen": "banco",
+  "clave": "en rionegro se firmo la constitucion de 1863 una de las mas importantes en la historia del pais",
+  "fecha": "2026-12-02",
+  "hora": "13:01",
+  "turno": "13",
+  "imagen": "publicadas/2026-12/20261202_130144_pueblo.jpg",
+  "ids": {
+   "instagram": "17922975081533349",
+   "facebook": "122101667289566771"
+  },
+  "historia": {
+   "instagram": "17956871064306943",
+   "facebook": "1551420233530913"
+  }
  }
 ]
