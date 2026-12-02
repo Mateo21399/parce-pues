@@ -7,6 +7,7 @@ import requests
 
 V = "v23.0"
 TOKEN = os.environ["META_TOKEN"]
+print(f"::add-mask::{TOKEN}")
 PAGINA = os.environ.get("FB_PAGE_ID", "")
 IG = os.environ.get("IG_USER_ID", "")
 salida = {}
@@ -21,6 +22,7 @@ def get(ruta, token=None, **params):
     if "error" in j:
         e = j["error"]
         return {"error": {k: e.get(k) for k in ("message", "code", "error_subcode", "type")}}
+    j.pop("paging", None)  # trae el token dentro de los links: nunca mostrarlo
     return j
 
 
@@ -46,6 +48,7 @@ if PAGINA:
     p = get(PAGINA, fields="access_token,name,followers_count,fan_count")
     if p.get("access_token"):
         token_pagina = p.pop("access_token")
+        print(f"::add-mask::{token_pagina}")
     guardar("facebook_pagina", p)
 
 # ---------- Instagram ----------
@@ -83,8 +86,11 @@ if PAGINA:
                 fields="id,message,created_time,permalink_url,shares,reactions.summary(true).limit(0),comments.summary(true).limit(0)")
     lista = []
     for p in posts.get("data", []):
-        ins = get(f"{p['id']}/insights", token=token_pagina, metric="post_impressions_unique,post_media_view,post_clicks")
-        valores = {x["name"]: (x.get("values") or [{}])[0].get("value") for x in ins.get("data", [])}
+        valores, ins = {}, {}
+        for met in ("post_media_view", "post_impressions_unique", "post_clicks"):
+            r = get(f"{p['id']}/insights", token=token_pagina, metric=met)
+            for x in r.get("data", []):
+                valores[x["name"]] = (x.get("values") or [{}])[0].get("value")
         lista.append({"fecha": p.get("created_time"), "texto": (p.get("message") or "")[:70],
                       "reacciones": p.get("reactions", {}).get("summary", {}).get("total_count"),
                       "comentarios": p.get("comments", {}).get("summary", {}).get("total_count"),
