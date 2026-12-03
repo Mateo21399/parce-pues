@@ -565,5 +565,24 @@
    "instagram": "18659448766023691",
    "facebook": "1676759223802906"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "En Medellín una loma no es loma hasta que uno la sube con mercado.",
+  "origen": "banco",
+  "tema": "ciudad",
+  "clave": "en medellin una loma no es loma hasta que uno la sube con mercado",
+  "fecha": "2026-12-02",
+  "hora": "21:01",
+  "turno": "21",
+  "imagen": "publicadas/2026-12/20261202_210129_frase.jpg",
+  "ids": {
+   "instagram": "17959345284322443",
+   "facebook": "122101938825566771"
+  },
+  "historia": {
+   "instagram": "18141259777644758",
+   "facebook": "4157480917716326"
+  }
  }
 ]
