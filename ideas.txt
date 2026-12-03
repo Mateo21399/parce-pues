@@ -1,6 +1,5 @@
 # Escriba aquí sus ideas, una por línea. El programa las usa primero y las borra cuando las publica.
 # Ejemplo: el paisa que lleva tupper a todas las fiestas
-@2026-12-03 7 Querido diciembre: venga suave, que noviembre me dejó sin plata y sin ganas.
 @2026-12-03 13 Se vende sahumerio con olor a chicharrón. Espanta las malas energías y le abre el apetito a toda la casa.
 @2026-12-03 16 Diciembre es bonito hasta que llega el extracto de la tarjeta en enero.
 @2026-12-03 19 Me escribió "jaja" con una sola "j". Ahí entendí que no era conmigo.
