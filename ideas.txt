@@ -1,6 +1,5 @@
 # Escriba aquí sus ideas, una por línea. El programa las usa primero y las borra cuando las publica.
 # Ejemplo: el paisa que lleva tupper a todas las fiestas
-@2026-12-04 7 No me gusta nadie, pero si me invitan a comer lo pienso.
 @2026-12-04 10 Me pidieron que me describiera en una palabra y dije "antojado".
 @2026-12-04 13 No me gusta el chisme, pero cuénteme todo.
 @2026-12-04 16 El grupo de la familia: 70% cadenas, 20% stickers de flores y 10% chisme.
