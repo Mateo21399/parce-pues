@@ -723,5 +723,24 @@
   "historia": {
    "facebook": "1914749666348438"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "No me gusta el chisme, pero cuénteme todo.",
+  "origen": "idea de Mateo",
+  "idea": "@2026-12-04 13 No me gusta el chisme, pero cuénteme todo.",
+  "hashtags": [],
+  "clave": "no me gusta el chisme pero cuenteme todo",
+  "fecha": "2026-12-04",
+  "hora": "13:01",
+  "turno": "13",
+  "imagen": "publicadas/2026-12/20261204_130140_frase.jpg",
+  "ids": {
+   "facebook": "122103607707566771"
+  },
+  "historia": {
+   "instagram": "18655052695000306",
+   "facebook": "1714007033768254"
+  }
  }
 ]
