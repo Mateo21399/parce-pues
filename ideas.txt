@@ -1,6 +1,5 @@
 # Escriba aquí sus ideas, una por línea. El programa las usa primero y las borra cuando las publica.
 # Ejemplo: el paisa que lleva tupper a todas las fiestas
-@2026-12-04 21 Prometí ir al gimnasio en enero. Fui a averiguar el precio. Eso cuenta.
 @2026-12-05 9 Antes no podía creer que un adulto no trajera ni un peso, hoy lo creo y lo vivo.
 @2026-12-05 19 Justo cuando quiero dejar de tomar, llega diciembre.
 @2026-12-05 13 La señora del balcón no tiene Wi-Fi, pero sabe todo lo que pasa en el barrio antes que Noticias Caracol.
