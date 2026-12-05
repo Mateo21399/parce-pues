@@ -761,5 +761,25 @@
   "historia": {
    "facebook": "2440451443448792"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Mood de hoy: paraliqui paralaca macaraca mariluqui marileri mirilara",
+  "origen": "idea de Mateo",
+  "idea": "@2026-12-04 19 Mood de hoy: paraliqui paralaca macaraca mariluqui marileri mirilara",
+  "hashtags": [],
+  "clave": "mood de hoy paraliqui paralaca macaraca mariluqui marileri mirilara",
+  "fecha": "2026-12-04",
+  "hora": "19:01",
+  "turno": "19",
+  "imagen": "publicadas/2026-12/20261204_190129_frase.jpg",
+  "ids": {
+   "instagram": "18123445883279649",
+   "facebook": "122103804543566771"
+  },
+  "historia": {
+   "instagram": "18132812896857446",
+   "facebook": "2447449106099380"
+  }
  }
 ]
