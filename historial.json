@@ -801,5 +801,33 @@
    "instagram": "18127502557898069",
    "facebook": "1676661400591053"
   }
+ },
+ {
+  "tipo": "clima",
+  "texto": "Lluvia hoy: los charcos de la ciudad ya están calentando.",
+  "subtitulo": "Medellín · mín 18° · máx 26° · lluvia 100%",
+  "datos": {
+   "actual": 19,
+   "max": 26,
+   "min": 18,
+   "prob": 100,
+   "codigo": 81,
+   "categoria": "lluvia"
+  },
+  "plantilla": "Lluvia hoy: los charcos de la ciudad ya están calentando.",
+  "origen": "banco",
+  "clave": "lluvia hoy los charcos de la ciudad ya estan calentando",
+  "fecha": "2026-12-05",
+  "hora": "07:01",
+  "turno": "7",
+  "imagen": "publicadas/2026-12/20261205_070126_clima.jpg",
+  "ids": {
+   "instagram": "18379677769208804",
+   "facebook": "122104272891566771"
+  },
+  "historia": {
+   "instagram": "18000866318834716",
+   "facebook": "3114840712325078"
+  }
  }
 ]
