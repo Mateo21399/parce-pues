@@ -1,5 +1,4 @@
 # Escriba aquí sus ideas, una por línea. El programa las usa primero y las borra cuando las publica.
 # Ejemplo: el paisa que lleva tupper a todas las fiestas
 @2026-12-05 19 Justo cuando quiero dejar de tomar, llega diciembre.
-@2026-12-05 13 La señora del balcón no tiene Wi-Fi, pero sabe todo lo que pasa en el barrio antes que Noticias Caracol.
 @2026-12-05 16 Esta joven promesa ya no está tan joven y ya no promete nada.
