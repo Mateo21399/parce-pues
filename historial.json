@@ -967,5 +967,24 @@
    "instagram": "18181465933477296",
    "facebook": "1516126623958238"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "El 7 se prenden las velitas y se apagan las ganas de madrugar el 8.",
+  "origen": "banco",
+  "tema": "velitas",
+  "clave": "el 7 se prenden las velitas y se apagan las ganas de madrugar el 8",
+  "fecha": "2026-12-06",
+  "hora": "07:01",
+  "turno": "7",
+  "imagen": "publicadas/2026-12/20261206_070129_frase.jpg",
+  "ids": {
+   "instagram": "18437483299196789",
+   "facebook": "122105350521566771"
+  },
+  "historia": {
+   "instagram": "18121601809789894",
+   "facebook": "1524554946198296"
+  }
  }
 ]
