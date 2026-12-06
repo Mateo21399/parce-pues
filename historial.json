@@ -1025,5 +1025,24 @@
    "instagram": "17914891527304982",
    "facebook": "1001560485903122"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "La meta del día de velitas: que dure más la vela que la natilla.",
+  "origen": "banco",
+  "tema": "velitas",
+  "clave": "la meta del dia de velitas que dure mas la vela que la natilla",
+  "fecha": "2026-12-06",
+  "hora": "13:01",
+  "turno": "13",
+  "imagen": "publicadas/2026-12/20261206_130129_frase.jpg",
+  "ids": {
+   "instagram": "18024967262955393",
+   "facebook": "122105668749566771"
+  },
+  "historia": {
+   "instagram": "18287013451290666",
+   "facebook": "1412157807447647"
+  }
  }
 ]
