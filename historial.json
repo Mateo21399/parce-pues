@@ -948,5 +948,24 @@
    "instagram": "17921082060497296",
    "facebook": "957769600602605"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "En Medellín para llegar a cualquier lado hay que subir, aunque uno vaya bajando.",
+  "origen": "banco",
+  "tema": "ciudad",
+  "clave": "en medellin para llegar a cualquier lado hay que subir aunque uno vaya bajando",
+  "fecha": "2026-12-05",
+  "hora": "21:02",
+  "turno": "21",
+  "imagen": "publicadas/2026-12/20261205_210203_frase.jpg",
+  "ids": {
+   "instagram": "18130763645489713",
+   "facebook": "122104902531566771"
+  },
+  "historia": {
+   "instagram": "18181465933477296",
+   "facebook": "1516126623958238"
+  }
  }
 ]
