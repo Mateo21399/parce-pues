@@ -986,5 +986,24 @@
    "instagram": "18121601809789894",
    "facebook": "1524554946198296"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Diciembre: el mes oficial del \"yo pongo el hielo\".",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "diciembre el mes oficial del yo pongo el hielo",
+  "fecha": "2026-12-06",
+  "hora": "10:01",
+  "turno": "10",
+  "imagen": "publicadas/2026-12/20261206_100134_frase.jpg",
+  "ids": {
+   "instagram": "18478157305140869",
+   "facebook": "122105498907566771"
+  },
+  "historia": {
+   "instagram": "18038236400852381",
+   "facebook": "1135031622504384"
+  }
  }
 ]
