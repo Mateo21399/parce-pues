@@ -31,9 +31,6 @@ COMENTARIOS = [
     "Basado en hechos reales 🎬",
     "El que se ofendió es porque es así 😏",
     "Esto no es indirecta... bueno, sí 😏",
-    "Mucho visaje pa' algo tan cierto 😂",
-    "Puro parche de barrio 🏘️",
-    "Del barrio pa'l mundo 🌎",
     "Breve pero real 💯",
     "Ni la cucha me conoce tan bien 😂",
     "Me dolió en el alma y en la billetera 💸",
@@ -277,7 +274,7 @@ def crear_contenido(tipo, config, hist, momento):
 def elegir_contenido(opciones, config, hist, momento):
     opciones = list(opciones)
     random.shuffle(opciones)
-    respaldo = ["frase", "clima"]  # solo humor (Mateo, 2 de diciembre)
+    respaldo = ["frase"]  # solo humor y sin temperatura (Mateo, 2 y 5 de diciembre)
     for tipo in opciones + [t for t in respaldo if t not in opciones]:
         pub = crear_contenido(tipo, config, hist, momento)
         if pub:
