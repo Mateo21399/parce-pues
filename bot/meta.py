@@ -1,4 +1,5 @@
 """Publica en Instagram y en la página de Facebook con la API oficial de Meta (Graph API)."""
+import json
 import os
 import time
 
@@ -44,6 +45,34 @@ def instagram(config, url_imagen, texto):
         time.sleep(5)
     return _post(config, f"{c['instagram']}/media_publish",
                  {"creation_id": contenedor, "access_token": c["token"]})["id"]
+
+
+def instagram_carrusel(config, urls, texto):
+    """Varias imágenes en una sola publicación de Instagram."""
+    c = credenciales()
+    hijos = []
+    for url in urls:
+        hijo = _post(config, f"{c['instagram']}/media",
+                     {"image_url": url, "is_carousel_item": "true", "access_token": c["token"]})["id"]
+        _esperar_instagram(config, hijo, c["token"], intentos=30)
+        hijos.append(hijo)
+    contenedor = _post(config, f"{c['instagram']}/media", {
+        "media_type": "CAROUSEL", "children": ",".join(hijos), "caption": texto,
+        "access_token": c["token"]})["id"]
+    _esperar_instagram(config, contenedor, c["token"], intentos=30)
+    return _post(config, f"{c['instagram']}/media_publish",
+                 {"creation_id": contenedor, "access_token": c["token"]})["id"]
+
+
+def facebook_varias(config, urls, texto):
+    """Varias fotos en una sola publicación de la página de Facebook."""
+    c = credenciales()
+    datos = {"message": texto, "access_token": c["token"]}
+    for i, url in enumerate(urls):
+        foto = _post(config, f"{c['pagina']}/photos",
+                     {"url": url, "published": "false", "access_token": c["token"]})["id"]
+        datos[f"attached_media[{i}]"] = json.dumps({"media_fbid": foto})
+    return _post(config, f"{c['pagina']}/feed", datos)["id"]
 
 
 def facebook(config, url_imagen, texto):

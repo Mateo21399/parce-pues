@@ -155,6 +155,13 @@ def tomar_idea(config, hist):
     for idea in fijas + libres:
         texto, _, tags = cuerpo_idea(idea).partition("||")  # opcional: "frase || #tag1 #tag2"
         texto, tags = texto.strip(), tags.split()
+        if "##" in texto:  # carrusel: "frase 1 ## frase 2" = varias fotos en una sola publicación
+            textos = [t.strip() for t in texto.split("##") if t.strip()]
+            if textos and not H.ya_usada(" ".join(textos), hist):
+                return {"tipo": "frase", "texto": " ".join(textos), "textos": textos,
+                        "origen": "idea de Mateo", "idea": idea, "hashtags": tags}
+            quitar_idea(idea)
+            return None
         import ia
         if ia.disponible(config):
             texto = ia.desde_idea(config, texto) or ""
@@ -402,6 +409,58 @@ def publicar_historia(config, ruta_post):
     return ids
 
 
+def rutas_carrusel(pub, ruta):
+    if not pub.get("textos"):
+        return [ruta]
+    return [ruta.with_name(f"{ruta.stem}_{i + 1}.jpg") for i in range(len(pub["textos"]))]
+
+
+def publicar_carrusel(config, pub, momento, turno, caption, hist):
+    """Varias fotos en una sola publicación (carrusel en Instagram, varias fotos en Facebook)."""
+    import meta
+    from imagen import crear_imagen
+    base = RAIZ / "publicadas" / f"{momento:%Y-%m}" / f"{momento:%Y%m%d_%H%M%S}_carrusel.jpg"
+    rutas = rutas_carrusel(pub, base)
+    for texto, r in zip(pub["textos"], rutas):
+        crear_imagen({**pub, "texto": texto}, config, r)
+    subir_a_github(rutas, f"Imágenes carrusel {momento:%Y-%m-%d %H:%M}")
+    urls = [url_publica(r) for r in rutas]
+
+    ids, errores = {}, []
+    if config["publicar_en"].get("instagram") and meta.credenciales()["instagram"]:
+        try:
+            ids["instagram"] = meta.instagram_carrusel(config, urls, caption)
+        except Exception as e:
+            errores.append(f"Instagram: {e}")
+    if config["publicar_en"].get("facebook") and meta.credenciales()["pagina"]:
+        try:
+            ids["facebook"] = meta.facebook_varias(config, urls, caption)
+        except Exception as e:
+            errores.append(f"Facebook: {e}")
+
+    if ids:
+        registro = dict(pub, clave=H.normalizar(pub["texto"]), fecha=momento.strftime("%Y-%m-%d"),
+                        hora=momento.strftime("%H:%M"), turno=turno, imagen=str(rutas[0].relative_to(RAIZ)),
+                        imagenes=[str(r.relative_to(RAIZ)) for r in rutas], ids=ids)
+        hist.append(registro)
+        H.guardar(hist)
+        print("Carrusel publicado:", ids)
+        if pub.get("idea"):
+            quitar_idea(pub["idea"])
+        if config.get("publicar_historias", True):
+            registro["historia"] = []
+            for r in rutas:
+                try:
+                    registro["historia"].append(publicar_historia(config, r))
+                except Exception as e:
+                    print(f"[error] historia: {e}")
+            H.guardar(hist)
+    for e in errores:
+        print("[error]", e)
+    if errores and not ids:
+        raise SystemExit("No se pudo publicar en ninguna red.")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--revisar", action="store_true")
@@ -473,8 +532,13 @@ def main():
 
     if args.prueba or not meta.configurado():
         ruta = RAIZ / "vista_previa" / f"{momento:%Y%m%d_%H%M%S}_{pub['tipo']}.jpg"
-        crear_imagen(pub, config, ruta)
-        print(f"Vista previa (no se publicó): {ruta}")
+        for i, r in enumerate(rutas_carrusel(pub, ruta)):
+            crear_imagen({**pub, "texto": pub["textos"][i]} if pub.get("textos") else pub, config, r)
+            print(f"Vista previa (no se publicó): {r}")
+        return
+
+    if pub.get("textos"):
+        publicar_carrusel(config, pub, momento, turno, caption, hist)
         return
 
     ruta = RAIZ / "publicadas" / f"{momento:%Y-%m}" / f"{momento:%Y%m%d_%H%M%S}_{pub['tipo']}.jpg"
