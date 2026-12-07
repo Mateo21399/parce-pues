@@ -1098,5 +1098,25 @@
     "facebook": "1817366932821019"
    }
   ]
+ },
+ {
+  "tipo": "frase",
+  "texto": "Esta noche tan fría y usted sin poder arruncharse conmigo. Qué pesar.",
+  "origen": "idea de Mateo",
+  "idea": "Esta noche tan fría y usted sin poder arruncharse conmigo. Qué pesar.",
+  "hashtags": [],
+  "clave": "esta noche tan fria y usted sin poder arruncharse conmigo que pesar",
+  "fecha": "2026-12-06",
+  "hora": "20:22",
+  "turno": "manual-2022",
+  "imagen": "publicadas/2026-12/20261206_202220_frase.jpg",
+  "ids": {
+   "instagram": "18344748367273140",
+   "facebook": "122105923467566771"
+  },
+  "historia": {
+   "instagram": "18508655248099871",
+   "facebook": "1141034605384805"
+  }
  }
 ]
