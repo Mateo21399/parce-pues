@@ -1216,5 +1216,24 @@
    "instagram": "18113202347627747",
    "facebook": "1947866996183418"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "En mi casa no se bota nada: el tarro de helado ahora guarda frijoles.",
+  "origen": "banco",
+  "tema": "familia",
+  "clave": "en mi casa no se bota nada el tarro de helado ahora guarda frijoles",
+  "fecha": "2026-12-07",
+  "hora": "16:50",
+  "turno": "16",
+  "imagen": "publicadas/2026-12/20261207_165047_frase.jpg",
+  "ids": {
+   "instagram": "17922305973556598",
+   "facebook": "122106931803566771"
+  },
+  "historia": {
+   "instagram": "18101227634680715",
+   "facebook": "1864037474632707"
+  }
  }
 ]
