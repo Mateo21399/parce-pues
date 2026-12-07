@@ -1064,5 +1064,39 @@
    "instagram": "18114493208262707",
    "facebook": "1029189016210111"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Pierdan la esperanza: el único hombre bueno que quedaba era yo. Pierdan la esperanza: la única mujer buena que quedaba era yo.",
+  "textos": [
+   "Pierdan la esperanza: el único hombre bueno que quedaba era yo.",
+   "Pierdan la esperanza: la única mujer buena que quedaba era yo."
+  ],
+  "origen": "idea de Mateo",
+  "idea": "@2026-12-06 19 Pierdan la esperanza: el único hombre bueno que quedaba era yo. ## Pierdan la esperanza: la única mujer buena que quedaba era yo.",
+  "hashtags": [],
+  "clave": "pierdan la esperanza el unico hombre bueno que quedaba era yo pierdan la esperanza la unica mujer buena que quedaba era yo",
+  "fecha": "2026-12-06",
+  "hora": "19:01",
+  "turno": "19",
+  "imagen": "publicadas/2026-12/20261206_190130_carrusel_1.jpg",
+  "imagenes": [
+   "publicadas/2026-12/20261206_190130_carrusel_1.jpg",
+   "publicadas/2026-12/20261206_190130_carrusel_2.jpg"
+  ],
+  "ids": {
+   "instagram": "17970738054206450",
+   "facebook": "1495826653608405_122105878209566771"
+  },
+  "historia": [
+   {
+    "instagram": "18122963522003752",
+    "facebook": "1161849426333981"
+   },
+   {
+    "instagram": "18006387107805464",
+    "facebook": "1817366932821019"
+   }
+  ]
  }
 ]

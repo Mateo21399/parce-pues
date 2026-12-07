@@ -1,4 +1,3 @@
 # Escriba aquí sus ideas, una por línea. El programa las usa primero y las borra cuando las publica.
 # Ejemplo: el paisa que lleva tupper a todas las fiestas
-@2026-12-06 19 Pierdan la esperanza: el único hombre bueno que quedaba era yo. ## Pierdan la esperanza: la única mujer buena que quedaba era yo.
 @2026-12-06 21 Ya es oficial: todo lo que no hice este año queda pa' enero.
