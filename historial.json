@@ -1315,5 +1315,24 @@
    "instagram": "17961398301271240",
    "facebook": "1584357933726954"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Hoy amanecí con ganas de comerme el mundo. Empecé por una arepa.",
+  "origen": "banco",
+  "tema": "general",
+  "clave": "hoy amaneci con ganas de comerme el mundo empece por una arepa",
+  "fecha": "2026-12-08",
+  "hora": "07:01",
+  "turno": "7",
+  "imagen": "publicadas/2026-12/20261208_070133_frase.jpg",
+  "ids": {
+   "instagram": "18141025318634382",
+   "facebook": "122107479321566771"
+  },
+  "historia": {
+   "instagram": "18116816864179709",
+   "facebook": "983614234550806"
+  }
  }
 ]
