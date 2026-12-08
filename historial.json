@@ -1373,5 +1373,24 @@
    "instagram": "18094609031694746",
    "facebook": "2175494499841991"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Diciembre es el único mes en que el parche arranca un martes y termina un domingo.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "diciembre es el unico mes en que el parche arranca un martes y termina un domingo",
+  "fecha": "2026-12-08",
+  "hora": "16:01",
+  "turno": "16",
+  "imagen": "publicadas/2026-12/20261208_160128_frase.jpg",
+  "ids": {
+   "instagram": "17912532210332708",
+   "facebook": "122107893957566771"
+  },
+  "historia": {
+   "instagram": "18126954583940845",
+   "facebook": "30505774635676212"
+  }
  }
 ]
