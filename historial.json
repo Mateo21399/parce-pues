@@ -1354,5 +1354,24 @@
    "instagram": "18101522336447829",
    "facebook": "1194433943241904"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Me dicen emprendedor porque vendo empanadas por el chat del edificio.",
+  "origen": "banco",
+  "tema": "trabajo",
+  "clave": "me dicen emprendedor porque vendo empanadas por el chat del edificio",
+  "fecha": "2026-12-08",
+  "hora": "13:01",
+  "turno": "13",
+  "imagen": "publicadas/2026-12/20261208_130141_frase.jpg",
+  "ids": {
+   "instagram": "18032243000703171",
+   "facebook": "122107740915566771"
+  },
+  "historia": {
+   "instagram": "18094609031694746",
+   "facebook": "2175494499841991"
+  }
  }
 ]
