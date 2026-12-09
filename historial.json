@@ -1449,5 +1449,24 @@
    "instagram": "18081797609725751",
    "facebook": "2258283298084156"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "La prima de diciembre: llega el lunes, se va el martes.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "la prima de diciembre llega el lunes se va el martes",
+  "fecha": "2026-12-09",
+  "hora": "10:01",
+  "turno": "10",
+  "imagen": "publicadas/2026-12/20261209_100141_frase.jpg",
+  "ids": {
+   "instagram": "18420762328085865",
+   "facebook": "122108731341566771"
+  },
+  "historia": {
+   "instagram": "17930654382442700",
+   "facebook": "1841004736792710"
+  }
  }
 ]
