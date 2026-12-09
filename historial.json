@@ -1411,5 +1411,24 @@
    "instagram": "18000371790099182",
    "facebook": "1473887044152462"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "En la noche de velitas la acera de la casa parece pista de aterrizaje.",
+  "origen": "banco",
+  "tema": "velitas",
+  "clave": "en la noche de velitas la acera de la casa parece pista de aterrizaje",
+  "fecha": "2026-12-08",
+  "hora": "21:01",
+  "turno": "21",
+  "imagen": "publicadas/2026-12/20261208_210150_frase.jpg",
+  "ids": {
+   "instagram": "17876070882644548",
+   "facebook": "122108189727566771"
+  },
+  "historia": {
+   "instagram": "18011390840791278",
+   "facebook": "1960113378697319"
+  }
  }
 ]
