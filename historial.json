@@ -1392,5 +1392,24 @@
    "instagram": "18126954583940845",
    "facebook": "30505774635676212"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Velitas: mi papá con el encendedor como si estuviera desactivando una bomba.",
+  "origen": "banco",
+  "tema": "velitas",
+  "clave": "velitas mi papa con el encendedor como si estuviera desactivando una bomba",
+  "fecha": "2026-12-08",
+  "hora": "19:01",
+  "turno": "19",
+  "imagen": "publicadas/2026-12/20261208_190131_frase.jpg",
+  "ids": {
+   "instagram": "18441993439145372",
+   "facebook": "122108096385566771"
+  },
+  "historia": {
+   "instagram": "18000371790099182",
+   "facebook": "1473887044152462"
+  }
  }
 ]
