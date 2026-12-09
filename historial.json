@@ -1430,5 +1430,24 @@
    "instagram": "18011390840791278",
    "facebook": "1960113378697319"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Lunes: el día en que el despertador se cree mi jefe.",
+  "origen": "banco",
+  "tema": "general",
+  "clave": "lunes el dia en que el despertador se cree mi jefe",
+  "fecha": "2026-12-09",
+  "hora": "07:01",
+  "turno": "7",
+  "imagen": "publicadas/2026-12/20261209_070136_frase.jpg",
+  "ids": {
+   "instagram": "18025419476958226",
+   "facebook": "122108629323566771"
+  },
+  "historia": {
+   "instagram": "18081797609725751",
+   "facebook": "2258283298084156"
+  }
  }
 ]
