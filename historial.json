@@ -1487,5 +1487,24 @@
    "instagram": "18101232104409928",
    "facebook": "1121920687528523"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "La pinta del 24 ya está separada. La plata para pagarla, todavía no.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "la pinta del 24 ya esta separada la plata para pagarla todavia no",
+  "fecha": "2026-12-09",
+  "hora": "16:02",
+  "turno": "16",
+  "imagen": "publicadas/2026-12/20261209_160201_frase.jpg",
+  "ids": {
+   "instagram": "18381579520214750",
+   "facebook": "122108891835566771"
+  },
+  "historia": {
+   "instagram": "17981536137146589",
+   "facebook": "2161328674750933"
+  }
  }
 ]
