@@ -1468,5 +1468,24 @@
    "instagram": "17930654382442700",
    "facebook": "1841004736792710"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Este diciembre me voy a portar juicioso. Mentiras, me voy a portar como siempre.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "este diciembre me voy a portar juicioso mentiras me voy a portar como siempre",
+  "fecha": "2026-12-09",
+  "hora": "13:01",
+  "turno": "13",
+  "imagen": "publicadas/2026-12/20261209_130158_frase.jpg",
+  "ids": {
+   "instagram": "18163905439506965",
+   "facebook": "122108830041566771"
+  },
+  "historia": {
+   "instagram": "18101232104409928",
+   "facebook": "1121920687528523"
+  }
  }
 ]
