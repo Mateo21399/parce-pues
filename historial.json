@@ -1582,5 +1582,24 @@
    "instagram": "17878864206638482",
    "facebook": "1177831914624191"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Cuando la tienda fía, el barrio es feliz.",
+  "origen": "banco",
+  "tema": "general",
+  "clave": "cuando la tienda fia el barrio es feliz",
+  "fecha": "2026-12-10",
+  "hora": "13:01",
+  "turno": "13",
+  "imagen": "publicadas/2026-12/20261210_130133_frase.jpg",
+  "ids": {
+   "instagram": "18006975476796776",
+   "facebook": "122109380907566771"
+  },
+  "historia": {
+   "instagram": "18090046604549994",
+   "facebook": "1754679612743099"
+  }
  }
 ]
