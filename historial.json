@@ -1525,5 +1525,24 @@
    "instagram": "18154519666561099",
    "facebook": "1181550874557493"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Diciembre sin parranda es como buñuelo sin queso: no tiene sentido.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "diciembre sin parranda es como bunuelo sin queso no tiene sentido",
+  "fecha": "2026-12-09",
+  "hora": "21:01",
+  "turno": "21",
+  "imagen": "publicadas/2026-12/20261209_210136_frase.jpg",
+  "ids": {
+   "instagram": "17895487965457088",
+   "facebook": "122108986065566771"
+  },
+  "historia": {
+   "instagram": "18108434714342430",
+   "facebook": "3001138440240272"
+  }
  }
 ]
