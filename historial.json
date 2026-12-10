@@ -1601,5 +1601,24 @@
    "instagram": "18090046604549994",
    "facebook": "1754679612743099"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "El arbolito de mi casa tiene más extensiones que adornos.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "el arbolito de mi casa tiene mas extensiones que adornos",
+  "fecha": "2026-12-10",
+  "hora": "16:01",
+  "turno": "16",
+  "imagen": "publicadas/2026-12/20261210_160131_frase.jpg",
+  "ids": {
+   "instagram": "17983713177129123",
+   "facebook": "122109446781566771"
+  },
+  "historia": {
+   "instagram": "18666120976013914",
+   "facebook": "1853443415610372"
+  }
  }
 ]
