@@ -1506,5 +1506,24 @@
    "instagram": "17981536137146589",
    "facebook": "2161328674750933"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "El primo que solo aparece en diciembre ya preguntó a qué hora es la comida.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "el primo que solo aparece en diciembre ya pregunto a que hora es la comida",
+  "fecha": "2026-12-09",
+  "hora": "19:01",
+  "turno": "19",
+  "imagen": "publicadas/2026-12/20261209_190151_frase.jpg",
+  "ids": {
+   "instagram": "18047258237838494",
+   "facebook": "122108949783566771"
+  },
+  "historia": {
+   "instagram": "18154519666561099",
+   "facebook": "1181550874557493"
+  }
  }
 ]
