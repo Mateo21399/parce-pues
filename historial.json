@@ -1563,5 +1563,24 @@
    "instagram": "18104225450199764",
    "facebook": "1206181095194761"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Hice ejercicio hoy: subí las escalas de la casa con el mercado.",
+  "origen": "banco",
+  "tema": "general",
+  "clave": "hice ejercicio hoy subi las escalas de la casa con el mercado",
+  "fecha": "2026-12-10",
+  "hora": "10:01",
+  "turno": "10",
+  "imagen": "publicadas/2026-12/20261210_100141_frase.jpg",
+  "ids": {
+   "instagram": "17973877313964838",
+   "facebook": "122109314883566771"
+  },
+  "historia": {
+   "instagram": "17878864206638482",
+   "facebook": "1177831914624191"
+  }
  }
 ]
