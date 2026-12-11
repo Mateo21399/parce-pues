@@ -1695,5 +1695,24 @@
    "instagram": "17890586730625255",
    "facebook": "4539002983079861"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "El correo de \"urgente\" siempre llega a las 4:59 de la tarde del viernes.",
+  "origen": "banco",
+  "tema": "trabajo",
+  "clave": "el correo de urgente siempre llega a las 459 de la tarde del viernes",
+  "fecha": "2026-12-11",
+  "hora": "13:01",
+  "turno": "13",
+  "imagen": "publicadas/2026-12/20261211_130142_frase.jpg",
+  "ids": {
+   "instagram": "17949696393374660",
+   "facebook": "122109885243566771"
+  },
+  "historia": {
+   "instagram": "18111911456257842",
+   "facebook": "1923529498824376"
+  }
  }
 ]
