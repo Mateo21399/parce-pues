@@ -1620,5 +1620,24 @@
    "instagram": "18666120976013914",
    "facebook": "1853443415610372"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Ella: \"haga lo que quiera\". Yo: hice lo que quise. Ella: tres días sin hablarme.",
+  "origen": "banco",
+  "tema": "amor",
+  "clave": "ella haga lo que quiera yo hice lo que quise ella tres dias sin hablarme",
+  "fecha": "2026-12-10",
+  "hora": "19:01",
+  "turno": "19",
+  "imagen": "publicadas/2026-12/20261210_190132_frase.jpg",
+  "ids": {
+   "instagram": "18152059786565779",
+   "facebook": "122109486195566771"
+  },
+  "historia": {
+   "instagram": "18020313290991746",
+   "facebook": "3078842862474137"
+  }
  }
 ]
