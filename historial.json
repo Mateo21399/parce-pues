@@ -1714,5 +1714,24 @@
    "instagram": "18111911456257842",
    "facebook": "1923529498824376"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "La natilla de la abuela tiene más seguidores que esta página.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "la natilla de la abuela tiene mas seguidores que esta pagina",
+  "fecha": "2026-12-11",
+  "hora": "16:01",
+  "turno": "16",
+  "imagen": "publicadas/2026-12/20261211_160129_frase.jpg",
+  "ids": {
+   "instagram": "18198224929354895",
+   "facebook": "122109953541566771"
+  },
+  "historia": {
+   "instagram": "18013117727996056",
+   "facebook": "1314826757483932"
+  }
  }
 ]
