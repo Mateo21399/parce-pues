@@ -1676,5 +1676,24 @@
   "historia": {
    "facebook": "1702245678188371"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Dicen que diciembre pasa volando. Mi plata pasó primero.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "dicen que diciembre pasa volando mi plata paso primero",
+  "fecha": "2026-12-11",
+  "hora": "10:01",
+  "turno": "10",
+  "imagen": "publicadas/2026-12/20261211_100140_frase.jpg",
+  "ids": {
+   "instagram": "18105294917535572",
+   "facebook": "122109822303566771"
+  },
+  "historia": {
+   "instagram": "17890586730625255",
+   "facebook": "4539002983079861"
+  }
  }
 ]
