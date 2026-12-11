@@ -1658,5 +1658,23 @@
    "instagram": "18077256353623689",
    "facebook": "1336412685281268"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Diciembre en Medellín: el único mes en que la natilla se vuelve un grupo alimenticio.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "diciembre en medellin el unico mes en que la natilla se vuelve un grupo alimenticio",
+  "fecha": "2026-12-11",
+  "hora": "07:01",
+  "turno": "7",
+  "imagen": "publicadas/2026-12/20261211_070135_frase.jpg",
+  "ids": {
+   "instagram": "18189966805441678",
+   "facebook": "122109748437566771"
+  },
+  "historia": {
+   "facebook": "1702245678188371"
+  }
  }
 ]
