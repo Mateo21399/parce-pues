@@ -1771,5 +1771,24 @@
    "instagram": "17894489013469209",
    "facebook": "1973256403639536"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Este diciembre me prometí no gastar tanto. Promesa rota el 1 a las 3 de la tarde.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "este diciembre me prometi no gastar tanto promesa rota el 1 a las 3 de la tarde",
+  "fecha": "2026-12-12",
+  "hora": "07:01",
+  "turno": "7",
+  "imagen": "publicadas/2026-12/20261212_070130_frase.jpg",
+  "ids": {
+   "instagram": "18142751362644909",
+   "facebook": "122110196277566771"
+  },
+  "historia": {
+   "instagram": "17917695012581251",
+   "facebook": "2264764814080810"
+  }
  }
 ]
