@@ -1790,5 +1790,24 @@
    "instagram": "17917695012581251",
    "facebook": "2264764814080810"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "En diciembre la olla grande de la casa no descansa ni un día.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "en diciembre la olla grande de la casa no descansa ni un dia",
+  "fecha": "2026-12-12",
+  "hora": "10:01",
+  "turno": "10",
+  "imagen": "publicadas/2026-12/20261212_100132_frase.jpg",
+  "ids": {
+   "instagram": "18113664143524168",
+   "facebook": "122110266225566771"
+  },
+  "historia": {
+   "instagram": "18085457399753510",
+   "facebook": "1154038687541226"
+  }
  }
 ]
