@@ -1828,5 +1828,24 @@
    "instagram": "17884632543554509",
    "facebook": "1028185923037414"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Lunes: el día en que el café trabaja más que yo.",
+  "origen": "banco",
+  "tema": "trabajo",
+  "clave": "lunes el dia en que el cafe trabaja mas que yo",
+  "fecha": "2026-12-12",
+  "hora": "16:01",
+  "turno": "16",
+  "imagen": "publicadas/2026-12/20261212_160127_frase.jpg",
+  "ids": {
+   "instagram": "18000914310102651",
+   "facebook": "122110380777566771"
+  },
+  "historia": {
+   "instagram": "18139126117819601",
+   "facebook": "1635319554456766"
+  }
  }
 ]
