@@ -1752,5 +1752,24 @@
    "instagram": "17927501967226093",
    "facebook": "1132691216043202"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Diciembre: el mes en que todos somos cantantes con la novena.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "diciembre el mes en que todos somos cantantes con la novena",
+  "fecha": "2026-12-11",
+  "hora": "21:01",
+  "turno": "21",
+  "imagen": "publicadas/2026-12/20261211_210137_frase.jpg",
+  "ids": {
+   "instagram": "17921622051473941",
+   "facebook": "122110035411566771"
+  },
+  "historia": {
+   "instagram": "17894489013469209",
+   "facebook": "1973256403639536"
+  }
  }
 ]
