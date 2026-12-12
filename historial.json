@@ -1733,5 +1733,24 @@
    "instagram": "18013117727996056",
    "facebook": "1314826757483932"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "No estoy bravo, tengo hambre.",
+  "origen": "banco",
+  "tema": "actitud",
+  "clave": "no estoy bravo tengo hambre",
+  "fecha": "2026-12-11",
+  "hora": "19:01",
+  "turno": "19",
+  "imagen": "publicadas/2026-12/20261211_190131_frase.jpg",
+  "ids": {
+   "instagram": "17930179320445405",
+   "facebook": "122110005837566771"
+  },
+  "historia": {
+   "instagram": "17927501967226093",
+   "facebook": "1132691216043202"
+  }
  }
 ]
