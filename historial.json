@@ -1809,5 +1809,24 @@
    "instagram": "18085457399753510",
    "facebook": "1154038687541226"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "El \"mijo, ¿ya comió?\" de una mamá vale más que mil \"te quiero\".",
+  "origen": "banco",
+  "tema": "general",
+  "clave": "el mijo ya comio de una mama vale mas que mil te quiero",
+  "fecha": "2026-12-12",
+  "hora": "13:01",
+  "turno": "13",
+  "imagen": "publicadas/2026-12/20261212_130123_frase.jpg",
+  "ids": {
+   "instagram": "18010449753001280",
+   "facebook": "122110327731566771"
+  },
+  "historia": {
+   "instagram": "17884632543554509",
+   "facebook": "1028185923037414"
+  }
  }
 ]
