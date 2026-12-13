@@ -1866,5 +1866,24 @@
    "instagram": "18122365109089966",
    "facebook": "1144465201759120"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "No tengo plata, pero tengo un primo que tiene un amigo que distingue a alguien.",
+  "origen": "banco",
+  "tema": "general",
+  "clave": "no tengo plata pero tengo un primo que tiene un amigo que distingue a alguien",
+  "fecha": "2026-12-12",
+  "hora": "21:01",
+  "turno": "21",
+  "imagen": "publicadas/2026-12/20261212_210132_frase.jpg",
+  "ids": {
+   "instagram": "17981322264177024",
+   "facebook": "122110439367566771"
+  },
+  "historia": {
+   "instagram": "17908970658602695",
+   "facebook": "3206203046245930"
+  }
  }
 ]
