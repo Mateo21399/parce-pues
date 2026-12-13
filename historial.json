@@ -1847,5 +1847,24 @@
    "instagram": "18139126117819601",
    "facebook": "1635319554456766"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "En diciembre uno no visita a la familia, la familia lo visita a uno... con hambre.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "en diciembre uno no visita a la familia la familia lo visita a uno con hambre",
+  "fecha": "2026-12-12",
+  "hora": "19:01",
+  "turno": "19",
+  "imagen": "publicadas/2026-12/20261212_190136_frase.jpg",
+  "ids": {
+   "instagram": "17879786844586472",
+   "facebook": "122110418313566771"
+  },
+  "historia": {
+   "instagram": "18122365109089966",
+   "facebook": "1144465201759120"
+  }
  }
 ]
