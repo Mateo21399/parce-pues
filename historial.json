@@ -1923,5 +1923,24 @@
    "instagram": "18201144787400810",
    "facebook": "2330728810802164"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Diciembre: el mes en que uno engorda, se endeuda y aun así es feliz.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "diciembre el mes en que uno engorda se endeuda y aun asi es feliz",
+  "fecha": "2026-12-13",
+  "hora": "13:01",
+  "turno": "13",
+  "imagen": "publicadas/2026-12/20261213_130133_frase.jpg",
+  "ids": {
+   "instagram": "18184025644376810",
+   "facebook": "122110766733566771"
+  },
+  "historia": {
+   "instagram": "17913536685597693",
+   "facebook": "2920119808383990"
+  }
  }
 ]
