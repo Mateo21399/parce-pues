@@ -1904,5 +1904,24 @@
    "instagram": "18118768580324325",
    "facebook": "1798249324586604"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "La única dieta que hago en diciembre es dejar de contar los buñuelos.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "la unica dieta que hago en diciembre es dejar de contar los bunuelos",
+  "fecha": "2026-12-13",
+  "hora": "10:01",
+  "turno": "10",
+  "imagen": "publicadas/2026-12/20261213_100132_frase.jpg",
+  "ids": {
+   "instagram": "17981931471173755",
+   "facebook": "122110701129566771"
+  },
+  "historia": {
+   "instagram": "18201144787400810",
+   "facebook": "2330728810802164"
+  }
  }
 ]
