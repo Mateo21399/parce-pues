@@ -1885,5 +1885,24 @@
    "instagram": "17908970658602695",
    "facebook": "3206203046245930"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Diciembre es el único mes en que uno saluda a todo el barrio con un \"¡feliz navidad!\" desde el primero.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "diciembre es el unico mes en que uno saluda a todo el barrio con un feliz navidad desde el primero",
+  "fecha": "2026-12-13",
+  "hora": "07:01",
+  "turno": "7",
+  "imagen": "publicadas/2026-12/20261213_070156_frase.jpg",
+  "ids": {
+   "instagram": "17919292869475749",
+   "facebook": "122110614933566771"
+  },
+  "historia": {
+   "instagram": "18118768580324325",
+   "facebook": "1798249324586604"
+  }
  }
 ]
