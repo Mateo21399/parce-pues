@@ -2018,5 +2018,24 @@
    "instagram": "18349584751280940",
    "facebook": "2693924027735699"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "En diciembre el que no tiene parche se lo inventa.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "en diciembre el que no tiene parche se lo inventa",
+  "fecha": "2026-12-14",
+  "hora": "13:01",
+  "turno": "13",
+  "imagen": "publicadas/2026-12/20261214_130138_frase.jpg",
+  "ids": {
+   "instagram": "18106523771057481",
+   "facebook": "122111179467566771"
+  },
+  "historia": {
+   "instagram": "18032773616701364",
+   "facebook": "4572238506351219"
+  }
  }
 ]
