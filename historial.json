@@ -1961,5 +1961,24 @@
    "instagram": "18124018754075610",
    "facebook": "2625348454609411"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "En diciembre la música de la vecina no molesta. Bueno, molesta menos.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "en diciembre la musica de la vecina no molesta bueno molesta menos",
+  "fecha": "2026-12-13",
+  "hora": "21:01",
+  "turno": "21",
+  "imagen": "publicadas/2026-12/20261213_210135_frase.jpg",
+  "ids": {
+   "instagram": "18122077394103509",
+   "facebook": "122110890549566771"
+  },
+  "historia": {
+   "instagram": "18193277941412388",
+   "facebook": "2340304433509418"
+  }
  }
 ]
