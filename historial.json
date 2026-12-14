@@ -1980,5 +1980,24 @@
    "instagram": "18193277941412388",
    "facebook": "2340304433509418"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "El 31 salgo con la maleta a darle la vuelta a la cuadra. El año pasado llegué hasta la tienda.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "el 31 salgo con la maleta a darle la vuelta a la cuadra el ano pasado llegue hasta la tienda",
+  "fecha": "2026-12-14",
+  "hora": "07:01",
+  "turno": "7",
+  "imagen": "publicadas/2026-12/20261214_070133_frase.jpg",
+  "ids": {
+   "instagram": "18132125962859252",
+   "facebook": "122111047341566771"
+  },
+  "historia": {
+   "instagram": "17921821671262510",
+   "facebook": "2121477881872081"
+  }
  }
 ]
