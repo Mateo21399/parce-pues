@@ -1999,5 +1999,24 @@
    "instagram": "17921821671262510",
    "facebook": "2121477881872081"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "La lista de regalos: larga. La quincena: cortica.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "la lista de regalos larga la quincena cortica",
+  "fecha": "2026-12-14",
+  "hora": "10:01",
+  "turno": "10",
+  "imagen": "publicadas/2026-12/20261214_100129_frase.jpg",
+  "ids": {
+   "instagram": "18122991809009303",
+   "facebook": "122111104047566771"
+  },
+  "historia": {
+   "instagram": "18349584751280940",
+   "facebook": "2693924027735699"
+  }
  }
 ]
