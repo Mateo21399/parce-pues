@@ -2076,5 +2076,24 @@
    "instagram": "17970219687232775",
    "facebook": "1831176971429904"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "En diciembre la dieta se toma vacaciones y no deja número de contacto.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "en diciembre la dieta se toma vacaciones y no deja numero de contacto",
+  "fecha": "2026-12-14",
+  "hora": "19:01",
+  "turno": "19",
+  "imagen": "publicadas/2026-12/20261214_190133_frase.jpg",
+  "ids": {
+   "instagram": "18134232766903729",
+   "facebook": "122111265279566771"
+  },
+  "historia": {
+   "instagram": "17939283150144952",
+   "facebook": "1202310599031219"
+  }
  }
 ]
