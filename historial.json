@@ -2114,5 +2114,24 @@
    "instagram": "18120295076123585",
    "facebook": "1708731894097815"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "En diciembre todos somos expertos en buñuelos... hasta que se revientan.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "en diciembre todos somos expertos en bunuelos hasta que se revientan",
+  "fecha": "2026-12-15",
+  "hora": "07:01",
+  "turno": "7",
+  "imagen": "publicadas/2026-12/20261215_070145_frase.jpg",
+  "ids": {
+   "instagram": "18129048655927128",
+   "facebook": "122111452683566771"
+  },
+  "historia": {
+   "instagram": "18066876998799375",
+   "facebook": "1782321160133548"
+  }
  }
 ]
