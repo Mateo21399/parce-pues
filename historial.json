@@ -2211,5 +2211,24 @@
    "instagram": "18004709754018789",
    "facebook": "1451819983607607"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Hoy estoy en modo avión, pero emocionalmente.",
+  "origen": "banco",
+  "tema": "actitud",
+  "clave": "hoy estoy en modo avion pero emocionalmente",
+  "fecha": "2026-12-15",
+  "hora": "21:01",
+  "turno": "21",
+  "imagen": "publicadas/2026-12/20261215_210147_frase.jpg",
+  "ids": {
+   "instagram": "18086026280379319",
+   "facebook": "122111702073566771"
+  },
+  "historia": {
+   "instagram": "18398188243225770",
+   "facebook": "1528319599391559"
+  }
  }
 ]
