@@ -2230,5 +2230,24 @@
    "instagram": "18398188243225770",
    "facebook": "1528319599391559"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "La frase más peligrosa en Medellín: \"camine, eso queda cerquita\".",
+  "origen": "banco",
+  "tema": "general",
+  "clave": "la frase mas peligrosa en medellin camine eso queda cerquita",
+  "fecha": "2026-12-16",
+  "hora": "07:01",
+  "turno": "7",
+  "imagen": "publicadas/2026-12/20261216_070142_frase.jpg",
+  "ids": {
+   "instagram": "17971437501240678",
+   "facebook": "122111865339566771"
+  },
+  "historia": {
+   "instagram": "17948632659380931",
+   "facebook": "1534847528550359"
+  }
  }
 ]
