@@ -2287,5 +2287,24 @@
    "instagram": "18104567675411871",
    "facebook": "1321799440119520"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Respondo mensajes, pero en mi horario: cuando me acuerde.",
+  "origen": "banco",
+  "tema": "actitud",
+  "clave": "respondo mensajes pero en mi horario cuando me acuerde",
+  "fecha": "2026-12-16",
+  "hora": "16:02",
+  "turno": "16",
+  "imagen": "publicadas/2026-12/20261216_160207_frase.jpg",
+  "ids": {
+   "instagram": "18124131586999208",
+   "facebook": "122112014211566771"
+  },
+  "historia": {
+   "instagram": "18138455896896429",
+   "facebook": "1046045765209216"
+  }
  }
 ]
