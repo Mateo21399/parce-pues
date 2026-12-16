@@ -2268,5 +2268,24 @@
    "instagram": "18139473769776754",
    "facebook": "1690557459327673"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "No es que yo coma mucho en diciembre, es que me ofrecen mucho y yo soy educado.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "no es que yo coma mucho en diciembre es que me ofrecen mucho y yo soy educado",
+  "fecha": "2026-12-16",
+  "hora": "13:01",
+  "turno": "13",
+  "imagen": "publicadas/2026-12/20261216_130141_frase.jpg",
+  "ids": {
+   "instagram": "18119450447275076",
+   "facebook": "122111970225566771"
+  },
+  "historia": {
+   "instagram": "18104567675411871",
+   "facebook": "1321799440119520"
+  }
  }
 ]
