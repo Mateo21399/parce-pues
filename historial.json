@@ -2192,5 +2192,24 @@
    "instagram": "18227739487341571",
    "facebook": "29828654456771377"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Las reuniones paisas empiezan a las 8 y la comida sale a las 11.",
+  "origen": "banco",
+  "tema": "general",
+  "clave": "las reuniones paisas empiezan a las 8 y la comida sale a las 11",
+  "fecha": "2026-12-15",
+  "hora": "19:01",
+  "turno": "19",
+  "imagen": "publicadas/2026-12/20261215_190132_frase.jpg",
+  "ids": {
+   "instagram": "17922649083551114",
+   "facebook": "122111678505566771"
+  },
+  "historia": {
+   "instagram": "18004709754018789",
+   "facebook": "1451819983607607"
+  }
  }
 ]
