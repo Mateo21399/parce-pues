@@ -2363,5 +2363,24 @@
    "instagram": "17919701145489206",
    "facebook": "1882667756097960"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Tranquilo, que el que madruga... igual se cansa.",
+  "origen": "banco",
+  "tema": "actitud",
+  "clave": "tranquilo que el que madruga igual se cansa",
+  "fecha": "2026-12-17",
+  "hora": "10:01",
+  "turno": "10",
+  "imagen": "publicadas/2026-12/20261217_100132_frase.jpg",
+  "ids": {
+   "instagram": "18140444971588640",
+   "facebook": "122112478509566771"
+  },
+  "historia": {
+   "instagram": "18121525166606624",
+   "facebook": "1690421209349306"
+  }
  }
 ]
