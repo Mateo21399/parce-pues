@@ -2325,5 +2325,24 @@
    "instagram": "18226273807343706",
    "facebook": "1709429424102071"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Arepa sin quesito es como domingo sin almuerzo donde la abuela.",
+  "origen": "banco",
+  "tema": "general",
+  "clave": "arepa sin quesito es como domingo sin almuerzo donde la abuela",
+  "fecha": "2026-12-16",
+  "hora": "21:01",
+  "turno": "21",
+  "imagen": "publicadas/2026-12/20261216_210154_frase.jpg",
+  "ids": {
+   "instagram": "18113419016202185",
+   "facebook": "122112221073566771"
+  },
+  "historia": {
+   "instagram": "17970382110216909",
+   "facebook": "1039487909232804"
+  }
  }
 ]
