@@ -2344,5 +2344,24 @@
    "instagram": "17970382110216909",
    "facebook": "1039487909232804"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Sí voy al gimnasio, cuando abran uno en mi cama.",
+  "origen": "banco",
+  "tema": "actitud",
+  "clave": "si voy al gimnasio cuando abran uno en mi cama",
+  "fecha": "2026-12-17",
+  "hora": "07:01",
+  "turno": "7",
+  "imagen": "publicadas/2026-12/20261217_070144_frase.jpg",
+  "ids": {
+   "instagram": "18078134258775746",
+   "facebook": "122112380469566771"
+  },
+  "historia": {
+   "instagram": "17919701145489206",
+   "facebook": "1882667756097960"
+  }
  }
 ]
