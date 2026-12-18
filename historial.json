@@ -2458,5 +2458,24 @@
    "instagram": "17894186283476362",
    "facebook": "1972085764164443"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Nadie madruga más que la vecina barriendo la acera.",
+  "origen": "banco",
+  "tema": "general",
+  "clave": "nadie madruga mas que la vecina barriendo la acera",
+  "fecha": "2026-12-18",
+  "hora": "07:01",
+  "turno": "7",
+  "imagen": "publicadas/2026-12/20261218_070135_frase.jpg",
+  "ids": {
+   "instagram": "18111913123976462",
+   "facebook": "122112818931566771"
+  },
+  "historia": {
+   "instagram": "18140975332760096",
+   "facebook": "2061577791202253"
+  }
  }
 ]
