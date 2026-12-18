@@ -2420,5 +2420,24 @@
    "instagram": "18387353818243122",
    "facebook": "1706332674224683"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "En la casa paisa el mejor lugar del sofá es del papá y nadie lo discute.",
+  "origen": "banco",
+  "tema": "familia",
+  "clave": "en la casa paisa el mejor lugar del sofa es del papa y nadie lo discute",
+  "fecha": "2026-12-17",
+  "hora": "19:01",
+  "turno": "19",
+  "imagen": "publicadas/2026-12/20261217_190139_frase.jpg",
+  "ids": {
+   "instagram": "18028216844867828",
+   "facebook": "122112621729566771"
+  },
+  "historia": {
+   "instagram": "18124493156064185",
+   "facebook": "1915260342830774"
+  }
  }
 ]
