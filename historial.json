@@ -2515,5 +2515,24 @@
    "instagram": "18006990204042907",
    "facebook": "1692963435643436"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "La novena es a las 7. Llegamos a las 8, justo para los buñuelos.",
+  "origen": "banco",
+  "tema": "novena",
+  "clave": "la novena es a las 7 llegamos a las 8 justo para los bunuelos",
+  "fecha": "2026-12-18",
+  "hora": "16:01",
+  "turno": "16",
+  "imagen": "publicadas/2026-12/20261218_160133_frase.jpg",
+  "ids": {
+   "instagram": "18655617190031733",
+   "facebook": "122112987213566771"
+  },
+  "historia": {
+   "instagram": "18102640277431143",
+   "facebook": "1067036886428098"
+  }
  }
 ]
