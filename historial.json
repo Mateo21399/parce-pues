@@ -2439,5 +2439,24 @@
    "instagram": "18124493156064185",
    "facebook": "1915260342830774"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Mi mamá dice \"no me ayude\" y después se queja de que nadie le ayuda.",
+  "origen": "banco",
+  "tema": "familia",
+  "clave": "mi mama dice no me ayude y despues se queja de que nadie le ayuda",
+  "fecha": "2026-12-17",
+  "hora": "21:01",
+  "turno": "21",
+  "imagen": "publicadas/2026-12/20261217_210128_frase.jpg",
+  "ids": {
+   "instagram": "18119921579188114",
+   "facebook": "122112644061566771"
+  },
+  "historia": {
+   "instagram": "17894186283476362",
+   "facebook": "1972085764164443"
+  }
  }
 ]
