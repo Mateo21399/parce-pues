@@ -2534,5 +2534,24 @@
    "instagram": "18102640277431143",
    "facebook": "1067036886428098"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Los alumbrados son hermosos, pero la fila para verlos es otro nivel de amor.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "los alumbrados son hermosos pero la fila para verlos es otro nivel de amor",
+  "fecha": "2026-12-18",
+  "hora": "19:01",
+  "turno": "19",
+  "imagen": "publicadas/2026-12/20261218_190129_frase.jpg",
+  "ids": {
+   "instagram": "18124093798966506",
+   "facebook": "122113017477566771"
+  },
+  "historia": {
+   "instagram": "18117160145624632",
+   "facebook": "2073451370452454"
+  }
  }
 ]
