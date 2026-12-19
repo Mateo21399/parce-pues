@@ -2553,5 +2553,24 @@
    "instagram": "18117160145624632",
    "facebook": "2073451370452454"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "El día de velitas es el único día que mi papá prende algo sin quejarse de la factura.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "el dia de velitas es el unico dia que mi papa prende algo sin quejarse de la factura",
+  "fecha": "2026-12-18",
+  "hora": "21:01",
+  "turno": "21",
+  "imagen": "publicadas/2026-12/20261218_210131_frase.jpg",
+  "ids": {
+   "instagram": "18662868553016006",
+   "facebook": "122113037343566771"
+  },
+  "historia": {
+   "instagram": "18021361652790709",
+   "facebook": "4512695272315244"
+  }
  }
 ]
