@@ -2591,5 +2591,23 @@
    "instagram": "18490588786113719",
    "facebook": "1731281675244940"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Sí lo leí, pero lo voy a contestar después.",
+  "origen": "banco",
+  "tema": "actitud",
+  "clave": "si lo lei pero lo voy a contestar despues",
+  "fecha": "2026-12-19",
+  "hora": "10:02",
+  "turno": "10",
+  "imagen": "publicadas/2026-12/20261219_100214_frase.jpg",
+  "ids": {
+   "instagram": "18130199972292630",
+   "facebook": "122113225383566771"
+  },
+  "historia": {
+   "facebook": "1505074058258216"
+  }
  }
 ]
