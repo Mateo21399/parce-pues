@@ -2609,5 +2609,24 @@
   "historia": {
    "facebook": "1505074058258216"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Sí trabajo, pero no me pidan sonreír los lunes.",
+  "origen": "banco",
+  "tema": "actitud",
+  "clave": "si trabajo pero no me pidan sonreir los lunes",
+  "fecha": "2026-12-19",
+  "hora": "13:01",
+  "turno": "13",
+  "imagen": "publicadas/2026-12/20261219_130137_frase.jpg",
+  "ids": {
+   "instagram": "18112770434575097",
+   "facebook": "122113285101566771"
+  },
+  "historia": {
+   "instagram": "18106075112536919",
+   "facebook": "1881686086499937"
+  }
  }
 ]
