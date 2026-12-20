@@ -2666,5 +2666,24 @@
    "instagram": "18029447006720012",
    "facebook": "3190090311349797"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Uno en diciembre: \"mañana sí madrugo\". Mañana en diciembre: no existe.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "uno en diciembre manana si madrugo manana en diciembre no existe",
+  "fecha": "2026-12-19",
+  "hora": "21:01",
+  "turno": "21",
+  "imagen": "publicadas/2026-12/20261219_210140_frase.jpg",
+  "ids": {
+   "instagram": "18161712109515264",
+   "facebook": "122113387713566771"
+  },
+  "historia": {
+   "instagram": "17958570255297486",
+   "facebook": "2088574071807266"
+  }
  }
 ]
