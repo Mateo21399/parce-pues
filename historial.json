@@ -2742,5 +2742,24 @@
    "instagram": "17999712048098509",
    "facebook": "1139619309113848"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "En la novena todos los primos peleando por la pandereta.",
+  "origen": "banco",
+  "tema": "novena",
+  "clave": "en la novena todos los primos peleando por la pandereta",
+  "fecha": "2026-12-20",
+  "hora": "16:01",
+  "turno": "16",
+  "imagen": "publicadas/2026-12/20261220_160136_frase.jpg",
+  "ids": {
+   "instagram": "18157667359549022",
+   "facebook": "122113676991566771"
+  },
+  "historia": {
+   "instagram": "18113185522956385",
+   "facebook": "1724513689056293"
+  }
  }
 ]
