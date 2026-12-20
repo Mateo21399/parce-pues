@@ -2647,5 +2647,24 @@
    "instagram": "18403153855200872",
    "facebook": "2141105239857144"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "En diciembre el grupo de WhatsApp de la familia revive como si nada.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "en diciembre el grupo de whatsapp de la familia revive como si nada",
+  "fecha": "2026-12-19",
+  "hora": "19:02",
+  "turno": "19",
+  "imagen": "publicadas/2026-12/20261219_190205_frase.jpg",
+  "ids": {
+   "instagram": "18102771026674058",
+   "facebook": "122113364283566771"
+  },
+  "historia": {
+   "instagram": "18029447006720012",
+   "facebook": "3190090311349797"
+  }
  }
 ]
