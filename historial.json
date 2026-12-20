@@ -2704,5 +2704,24 @@
    "instagram": "17916004797568954",
    "facebook": "1239305435293707"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "La novena de mi cuadra tiene maracas, tambor, pandereta y una tapa de olla.",
+  "origen": "banco",
+  "tema": "novena",
+  "clave": "la novena de mi cuadra tiene maracas tambor pandereta y una tapa de olla",
+  "fecha": "2026-12-20",
+  "hora": "10:01",
+  "turno": "10",
+  "imagen": "publicadas/2026-12/20261220_100145_frase.jpg",
+  "ids": {
+   "instagram": "17996232612081644",
+   "facebook": "122113582857566771"
+  },
+  "historia": {
+   "instagram": "17960874882275359",
+   "facebook": "1209538411410351"
+  }
  }
 ]
