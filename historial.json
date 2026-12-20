@@ -2723,5 +2723,24 @@
    "instagram": "17960874882275359",
    "facebook": "1209538411410351"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "En diciembre la cuadra entera se vuelve una sola familia, con chismes incluidos.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "en diciembre la cuadra entera se vuelve una sola familia con chismes incluidos",
+  "fecha": "2026-12-20",
+  "hora": "13:01",
+  "turno": "13",
+  "imagen": "publicadas/2026-12/20261220_130133_frase.jpg",
+  "ids": {
+   "instagram": "18128940370936833",
+   "facebook": "122113637733566771"
+  },
+  "historia": {
+   "instagram": "17999712048098509",
+   "facebook": "1139619309113848"
+  }
  }
 ]
