@@ -2685,5 +2685,24 @@
    "instagram": "17958570255297486",
    "facebook": "2088574071807266"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Uno en la novena: reza, canta, come y repite.",
+  "origen": "banco",
+  "tema": "novena",
+  "clave": "uno en la novena reza canta come y repite",
+  "fecha": "2026-12-20",
+  "hora": "07:01",
+  "turno": "7",
+  "imagen": "publicadas/2026-12/20261220_070137_frase.jpg",
+  "ids": {
+   "instagram": "18136124491934757",
+   "facebook": "122113534677566771"
+  },
+  "historia": {
+   "instagram": "17916004797568954",
+   "facebook": "1239305435293707"
+  }
  }
 ]
