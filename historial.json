@@ -2761,5 +2761,24 @@
    "instagram": "18113185522956385",
    "facebook": "1724513689056293"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "La abuela dijo \"lleve saco que va a llover\". Y llovió. Siempre tiene la razón.",
+  "origen": "banco",
+  "tema": "familia",
+  "clave": "la abuela dijo lleve saco que va a llover y llovio siempre tiene la razon",
+  "fecha": "2026-12-20",
+  "hora": "19:01",
+  "turno": "19",
+  "imagen": "publicadas/2026-12/20261220_190133_frase.jpg",
+  "ids": {
+   "instagram": "17968238892213841",
+   "facebook": "122113705317566771"
+  },
+  "historia": {
+   "instagram": "18123768541991020",
+   "facebook": "1490366036409363"
+  }
  }
 ]
