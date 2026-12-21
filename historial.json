@@ -2799,5 +2799,24 @@
    "instagram": "18110966615358361",
    "facebook": "4171508846488970"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Me dijeron que había natilla donde la vecina y ya estoy haciendo fila.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "me dijeron que habia natilla donde la vecina y ya estoy haciendo fila",
+  "fecha": "2026-12-21",
+  "hora": "07:01",
+  "turno": "7",
+  "imagen": "publicadas/2026-12/20261221_070135_frase.jpg",
+  "ids": {
+   "instagram": "18159188911532699",
+   "facebook": "122113878237566771"
+  },
+  "historia": {
+   "instagram": "18233395630329848",
+   "facebook": "29514351808174119"
+  }
  }
 ]
