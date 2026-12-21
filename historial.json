@@ -2780,5 +2780,24 @@
    "instagram": "18123768541991020",
    "facebook": "1490366036409363"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Nuestra relación es como el clima de Medellín: sol, aguacero y otra vez sol en una hora.",
+  "origen": "banco",
+  "tema": "amor",
+  "clave": "nuestra relacion es como el clima de medellin sol aguacero y otra vez sol en una hora",
+  "fecha": "2026-12-20",
+  "hora": "21:01",
+  "turno": "21",
+  "imagen": "publicadas/2026-12/20261220_210139_frase.jpg",
+  "ids": {
+   "instagram": "18136880848788814",
+   "facebook": "122113726257566771"
+  },
+  "historia": {
+   "instagram": "18110966615358361",
+   "facebook": "4171508846488970"
+  }
  }
 ]
