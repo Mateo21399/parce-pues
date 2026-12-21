@@ -2818,5 +2818,24 @@
    "instagram": "18233395630329848",
    "facebook": "29514351808174119"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Cuando uno dice \"ya mismo salgo\", el bus ya se fue.",
+  "origen": "banco",
+  "tema": "general",
+  "clave": "cuando uno dice ya mismo salgo el bus ya se fue",
+  "fecha": "2026-12-21",
+  "hora": "10:01",
+  "turno": "10",
+  "imagen": "publicadas/2026-12/20261221_100140_frase.jpg",
+  "ids": {
+   "instagram": "17959675851284526",
+   "facebook": "122113930035566771"
+  },
+  "historia": {
+   "instagram": "18141588022633833",
+   "facebook": "1562623712393899"
+  }
  }
 ]
