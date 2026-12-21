@@ -2837,5 +2837,24 @@
    "instagram": "18141588022633833",
    "facebook": "1562623712393899"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Diciembre: cuando el \"¿qué hacemos hoy?\" siempre termina en comida.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "diciembre cuando el que hacemos hoy siempre termina en comida",
+  "fecha": "2026-12-21",
+  "hora": "13:02",
+  "turno": "13",
+  "imagen": "publicadas/2026-12/20261221_130204_frase.jpg",
+  "ids": {
+   "instagram": "18096008810243944",
+   "facebook": "122113989117566771"
+  },
+  "historia": {
+   "instagram": "18151199140607875",
+   "facebook": "1537127838283372"
+  }
  }
 ]
