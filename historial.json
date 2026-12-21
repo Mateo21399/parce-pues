@@ -2856,5 +2856,24 @@
    "instagram": "18151199140607875",
    "facebook": "1537127838283372"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Ya estoy en la edad de emocionarme cuando el tomate está barato.",
+  "origen": "banco",
+  "tema": "general",
+  "clave": "ya estoy en la edad de emocionarme cuando el tomate esta barato",
+  "fecha": "2026-12-21",
+  "hora": "16:01",
+  "turno": "16",
+  "imagen": "publicadas/2026-12/20261221_160145_frase.jpg",
+  "ids": {
+   "instagram": "18404075941160889",
+   "facebook": "122114031441566771"
+  },
+  "historia": {
+   "instagram": "17896286403687864",
+   "facebook": "2361416197952387"
+  }
  }
 ]
