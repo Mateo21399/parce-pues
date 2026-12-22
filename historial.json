@@ -2894,5 +2894,24 @@
    "instagram": "17922515082517613",
    "facebook": "1484412660473191"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Yo no subo de peso en diciembre, entro en temporada de lujo.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "yo no subo de peso en diciembre entro en temporada de lujo",
+  "fecha": "2026-12-21",
+  "hora": "21:01",
+  "turno": "21",
+  "imagen": "publicadas/2026-12/20261221_210151_frase.jpg",
+  "ids": {
+   "instagram": "18081242093759713",
+   "facebook": "122114081727566771"
+  },
+  "historia": {
+   "instagram": "17896285854456811",
+   "facebook": "2523317738193522"
+  }
  }
 ]
