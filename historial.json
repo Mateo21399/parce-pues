@@ -2932,5 +2932,24 @@
    "instagram": "18138439711782913",
    "facebook": "1889076528761712"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Diciembre es el mes en que todos los primos se acuerdan de que uno existe.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "diciembre es el mes en que todos los primos se acuerdan de que uno existe",
+  "fecha": "2026-12-22",
+  "hora": "10:02",
+  "turno": "10",
+  "imagen": "publicadas/2026-12/20261222_100207_frase.jpg",
+  "ids": {
+   "instagram": "18240571912324179",
+   "facebook": "122114306583566771"
+  },
+  "historia": {
+   "instagram": "18104366291387156",
+   "facebook": "1214445490920094"
+  }
  }
 ]
