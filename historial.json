@@ -2970,5 +2970,24 @@
    "instagram": "17920333761482165",
    "facebook": "4629641203848705"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "El abuelo cuenta la misma historia cada domingo y uno se ríe igual cada domingo.",
+  "origen": "banco",
+  "tema": "familia",
+  "clave": "el abuelo cuenta la misma historia cada domingo y uno se rie igual cada domingo",
+  "fecha": "2026-12-22",
+  "hora": "16:01",
+  "turno": "16",
+  "imagen": "publicadas/2026-12/20261222_160148_frase.jpg",
+  "ids": {
+   "instagram": "17988746052121386",
+   "facebook": "122114413341566771"
+  },
+  "historia": {
+   "instagram": "17987685096134058",
+   "facebook": "1644511546891343"
+  }
  }
 ]
