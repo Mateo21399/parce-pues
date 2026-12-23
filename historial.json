@@ -3084,5 +3084,23 @@
    "instagram": "17925020364466174",
    "facebook": "29495798546713605"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "No importa cuánta natilla haga la abuela: siempre sobra y siempre se acaba.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "no importa cuanta natilla haga la abuela siempre sobra y siempre se acaba",
+  "fecha": "2026-12-23",
+  "hora": "16:01",
+  "turno": "16",
+  "imagen": "publicadas/2026-12/20261223_160145_frase.jpg",
+  "ids": {
+   "instagram": "17982430146178039",
+   "facebook": "122114744913566771"
+  },
+  "historia": {
+   "facebook": "2402961150439491"
+  }
  }
 ]
