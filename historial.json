@@ -2989,5 +2989,24 @@
    "instagram": "17987685096134058",
    "facebook": "1644511546891343"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "La tía en diciembre: \"¿y el trabajo?, ¿y la novia?, ¿y el carro?\". Yo: \"¿y la natilla?\"",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "la tia en diciembre y el trabajo y la novia y el carro yo y la natilla",
+  "fecha": "2026-12-22",
+  "hora": "19:01",
+  "turno": "19",
+  "imagen": "publicadas/2026-12/20261222_190136_frase.jpg",
+  "ids": {
+   "instagram": "18122026958027906",
+   "facebook": "122114444127566771"
+  },
+  "historia": {
+   "instagram": "18112302392575765",
+   "facebook": "1196839389733681"
+  }
  }
 ]
