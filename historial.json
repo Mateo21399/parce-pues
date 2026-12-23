@@ -3008,5 +3008,24 @@
    "instagram": "18112302392575765",
    "facebook": "1196839389733681"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "En la novena no hay que ser afinado, hay que ser entusiasta.",
+  "origen": "banco",
+  "tema": "novena",
+  "clave": "en la novena no hay que ser afinado hay que ser entusiasta",
+  "fecha": "2026-12-22",
+  "hora": "21:01",
+  "turno": "21",
+  "imagen": "publicadas/2026-12/20261222_210138_frase.jpg",
+  "ids": {
+   "instagram": "18083862095725709",
+   "facebook": "122114463759566771"
+  },
+  "historia": {
+   "instagram": "17894053215477671",
+   "facebook": "2649159312272122"
+  }
  }
 ]
