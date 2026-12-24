@@ -3121,5 +3121,24 @@
    "instagram": "18148616098591435",
    "facebook": "2079769349257324"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Me enamoré en el Metro, pero ella se bajó en la siguiente estación.",
+  "origen": "banco",
+  "tema": "amor",
+  "clave": "me enamore en el metro pero ella se bajo en la siguiente estacion",
+  "fecha": "2026-12-23",
+  "hora": "21:01",
+  "turno": "21",
+  "imagen": "publicadas/2026-12/20261223_210139_frase.jpg",
+  "ids": {
+   "instagram": "18043964345683724",
+   "facebook": "122114797239566771"
+  },
+  "historia": {
+   "instagram": "18008762796034263",
+   "facebook": "1696417111940992"
+  }
  }
 ]
