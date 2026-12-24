@@ -3102,5 +3102,24 @@
   "historia": {
    "facebook": "2402961150439491"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "La novena empieza en orden y termina en parranda. Así es la tradición.",
+  "origen": "banco",
+  "tema": "novena",
+  "clave": "la novena empieza en orden y termina en parranda asi es la tradicion",
+  "fecha": "2026-12-23",
+  "hora": "19:01",
+  "turno": "19",
+  "imagen": "publicadas/2026-12/20261223_190133_frase.jpg",
+  "ids": {
+   "instagram": "18175453450461720",
+   "facebook": "122114774955566771"
+  },
+  "historia": {
+   "instagram": "18148616098591435",
+   "facebook": "2079769349257324"
+  }
  }
 ]
