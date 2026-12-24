@@ -3178,5 +3178,24 @@
    "instagram": "18121971302014450",
    "facebook": "1846708486621084"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "El pesebre de mi casa tiene ovejas más grandes que la vaca. Nadie pregunta, todos aceptan.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "el pesebre de mi casa tiene ovejas mas grandes que la vaca nadie pregunta todos aceptan",
+  "fecha": "2026-12-24",
+  "hora": "13:02",
+  "turno": "13",
+  "imagen": "publicadas/2026-12/20261224_130200_frase.jpg",
+  "ids": {
+   "instagram": "18115525064264150",
+   "facebook": "122115079953566771"
+  },
+  "historia": {
+   "instagram": "18143083717653461",
+   "facebook": "2212567392665045"
+  }
  }
 ]
