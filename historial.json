@@ -3197,5 +3197,24 @@
    "instagram": "18143083717653461",
    "facebook": "2212567392665045"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Me ofrecieron natilla en cinco casas y en las cinco dije que sí. No me arrepiento.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "me ofrecieron natilla en cinco casas y en las cinco dije que si no me arrepiento",
+  "fecha": "2026-12-24",
+  "hora": "16:01",
+  "turno": "16",
+  "imagen": "publicadas/2026-12/20261224_160151_frase.jpg",
+  "ids": {
+   "instagram": "18104627942657249",
+   "facebook": "122115123255566771"
+  },
+  "historia": {
+   "instagram": "18124704761002690",
+   "facebook": "3038402216523923"
+  }
  }
 ]
