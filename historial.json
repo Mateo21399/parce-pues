@@ -3291,5 +3291,24 @@
    "instagram": "17998049334117003",
    "facebook": "1672695860377590"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "El 24 la comida no se acaba, se multiplica.",
+  "origen": "banco",
+  "tema": "nochebuena",
+  "clave": "el 24 la comida no se acaba se multiplica",
+  "fecha": "2026-12-25",
+  "hora": "13:01",
+  "turno": "13",
+  "imagen": "publicadas/2026-12/20261225_130134_frase.jpg",
+  "ids": {
+   "instagram": "18174016975485626",
+   "facebook": "122115386265566771"
+  },
+  "historia": {
+   "instagram": "18106882661449269",
+   "facebook": "1562468199272778"
+  }
  }
 ]
