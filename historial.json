@@ -3235,5 +3235,24 @@
    "instagram": "18132318238909794",
    "facebook": "1675224127691134"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "En Medellín uno no pregunta \"¿está lejos?\", pregunta \"¿es loma o es plano?\".",
+  "origen": "banco",
+  "tema": "ciudad",
+  "clave": "en medellin uno no pregunta esta lejos pregunta es loma o es plano",
+  "fecha": "2026-12-24",
+  "hora": "21:01",
+  "turno": "21",
+  "imagen": "publicadas/2026-12/20261224_210137_frase.jpg",
+  "ids": {
+   "instagram": "18104650484447516",
+   "facebook": "122115174309566771"
+  },
+  "historia": {
+   "instagram": "18029094725717947",
+   "facebook": "4250363645261280"
+  }
  }
 ]
