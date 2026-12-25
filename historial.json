@@ -3254,5 +3254,24 @@
    "instagram": "18029094725717947",
    "facebook": "4250363645261280"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Nochebuena sin abrazo de la abuela no cuenta.",
+  "origen": "banco",
+  "tema": "nochebuena",
+  "clave": "nochebuena sin abrazo de la abuela no cuenta",
+  "fecha": "2026-12-25",
+  "hora": "07:01",
+  "turno": "7",
+  "imagen": "publicadas/2026-12/20261225_070153_frase.jpg",
+  "ids": {
+   "instagram": "18198467161367658",
+   "facebook": "122115300375566771"
+  },
+  "historia": {
+   "instagram": "17891024202626848",
+   "facebook": "1161222073369543"
+  }
  }
 ]
