@@ -3216,5 +3216,24 @@
    "instagram": "18124704761002690",
    "facebook": "3038402216523923"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Mi mamá ya está escondiendo el pernil para que dure hasta el 24.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "mi mama ya esta escondiendo el pernil para que dure hasta el 24",
+  "fecha": "2026-12-24",
+  "hora": "19:01",
+  "turno": "19",
+  "imagen": "publicadas/2026-12/20261224_190139_frase.jpg",
+  "ids": {
+   "instagram": "18665481550015669",
+   "facebook": "122115154365566771"
+  },
+  "historia": {
+   "instagram": "18132318238909794",
+   "facebook": "1675224127691134"
+  }
  }
 ]
