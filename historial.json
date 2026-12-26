@@ -3348,5 +3348,24 @@
    "instagram": "17928827583451053",
    "facebook": "1614503153698993"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "En diciembre el problema no es la comida, es el \"coma que eso es solo una vez al año\" durante 31 días.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "en diciembre el problema no es la comida es el coma que eso es solo una vez al ano durante 31 dias",
+  "fecha": "2026-12-25",
+  "hora": "21:01",
+  "turno": "21",
+  "imagen": "publicadas/2026-12/20261225_210139_frase.jpg",
+  "ids": {
+   "instagram": "18114976262361367",
+   "facebook": "122115494607566771"
+  },
+  "historia": {
+   "instagram": "18114700846904066",
+   "facebook": "1512061057692911"
+  }
  }
 ]
