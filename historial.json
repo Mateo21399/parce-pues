@@ -3405,5 +3405,24 @@
    "instagram": "18145060285680635",
    "facebook": "1179354501743393"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "En el Metrocable uno se siente turista aunque vaya para el trabajo.",
+  "origen": "banco",
+  "tema": "ciudad",
+  "clave": "en el metrocable uno se siente turista aunque vaya para el trabajo",
+  "fecha": "2026-12-26",
+  "hora": "13:01",
+  "turno": "13",
+  "imagen": "publicadas/2026-12/20261226_130138_frase.jpg",
+  "ids": {
+   "instagram": "17947465935402795",
+   "facebook": "122115706035566771"
+  },
+  "historia": {
+   "instagram": "18112633114973664",
+   "facebook": "4612386988972836"
+  }
  }
 ]
