@@ -3386,5 +3386,24 @@
    "instagram": "18461027656126871",
    "facebook": "1532010628855599"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Mi mamá en diciembre: \"nadie toca el pesebre\". Mi sobrino: ya movió tres reyes magos.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "mi mama en diciembre nadie toca el pesebre mi sobrino ya movio tres reyes magos",
+  "fecha": "2026-12-26",
+  "hora": "10:01",
+  "turno": "10",
+  "imagen": "publicadas/2026-12/20261226_100136_frase.jpg",
+  "ids": {
+   "instagram": "18665964868060244",
+   "facebook": "122115662523566771"
+  },
+  "historia": {
+   "instagram": "18145060285680635",
+   "facebook": "1179354501743393"
+  }
  }
 ]
