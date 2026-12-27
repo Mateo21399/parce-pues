@@ -3519,5 +3519,24 @@
    "instagram": "18138081832806688",
    "facebook": "1212215278433585"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "En diciembre los planes no se hacen, se dan.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "en diciembre los planes no se hacen se dan",
+  "fecha": "2026-12-27",
+  "hora": "13:01",
+  "turno": "13",
+  "imagen": "publicadas/2026-12/20261227_130131_frase.jpg",
+  "ids": {
+   "instagram": "17923810260542173",
+   "facebook": "122115991539566771"
+  },
+  "historia": {
+   "instagram": "18110860514562892",
+   "facebook": "1723481639283852"
+  }
  }
 ]
