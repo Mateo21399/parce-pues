@@ -3462,5 +3462,24 @@
    "instagram": "17930325465445403",
    "facebook": "1640025144113168"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Lo hago ya. Ya mismo. Ahorita. Mañana.",
+  "origen": "banco",
+  "tema": "actitud",
+  "clave": "lo hago ya ya mismo ahorita manana",
+  "fecha": "2026-12-26",
+  "hora": "21:01",
+  "turno": "21",
+  "imagen": "publicadas/2026-12/20261226_210136_frase.jpg",
+  "ids": {
+   "instagram": "17996654019112858",
+   "facebook": "122115786285566771"
+  },
+  "historia": {
+   "instagram": "18137586208809532",
+   "facebook": "3755685274581244"
+  }
  }
 ]
