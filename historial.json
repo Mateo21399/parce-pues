@@ -3481,5 +3481,24 @@
    "instagram": "18137586208809532",
    "facebook": "3755685274581244"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "En Medellín uno no camina, uno escala.",
+  "origen": "banco",
+  "tema": "general",
+  "clave": "en medellin uno no camina uno escala",
+  "fecha": "2026-12-27",
+  "hora": "07:01",
+  "turno": "7",
+  "imagen": "publicadas/2026-12/20261227_070133_frase.jpg",
+  "ids": {
+   "instagram": "18087385937754454",
+   "facebook": "122115907047566771"
+  },
+  "historia": {
+   "instagram": "18032926076944776",
+   "facebook": "2666974664122879"
+  }
  }
 ]
