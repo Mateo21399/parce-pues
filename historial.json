@@ -3443,5 +3443,24 @@
    "instagram": "18084416087468888",
    "facebook": "2250428642235700"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Mi jefe me dijo que diera el 100%. Le di el 50% hoy y el otro 50% mañana.",
+  "origen": "banco",
+  "tema": "trabajo",
+  "clave": "mi jefe me dijo que diera el 100 le di el 50 hoy y el otro 50 manana",
+  "fecha": "2026-12-26",
+  "hora": "19:01",
+  "turno": "19",
+  "imagen": "publicadas/2026-12/20261226_190141_frase.jpg",
+  "ids": {
+   "instagram": "18450167617177167",
+   "facebook": "122115767001566771"
+  },
+  "historia": {
+   "instagram": "17930325465445403",
+   "facebook": "1640025144113168"
+  }
  }
 ]
