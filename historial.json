@@ -3613,5 +3613,24 @@
    "instagram": "17963660460321343",
    "facebook": "1755177106124645"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Diciembre llegó y mi presupuesto ya se fue de vacaciones sin mí.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "diciembre llego y mi presupuesto ya se fue de vacaciones sin mi",
+  "fecha": "2026-12-28",
+  "hora": "10:01",
+  "turno": "10",
+  "imagen": "publicadas/2026-12/20261228_100140_frase.jpg",
+  "ids": {
+   "instagram": "18441548413147134",
+   "facebook": "122116254447566771"
+  },
+  "historia": {
+   "instagram": "18138401041690649",
+   "facebook": "1828931751493912"
+  }
  }
 ]
