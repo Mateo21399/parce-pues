@@ -3556,5 +3556,24 @@
    "instagram": "18223403338356900",
    "facebook": "1183880941037843"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "En diciembre no se dice \"no tengo plata\", se dice \"después miramos\".",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "en diciembre no se dice no tengo plata se dice despues miramos",
+  "fecha": "2026-12-27",
+  "hora": "19:02",
+  "turno": "19",
+  "imagen": "publicadas/2026-12/20261227_190237_frase.jpg",
+  "ids": {
+   "instagram": "17972375244230171",
+   "facebook": "122116055211566771"
+  },
+  "historia": {
+   "instagram": "18122855008969875",
+   "facebook": "2459873208157513"
+  }
  }
 ]
