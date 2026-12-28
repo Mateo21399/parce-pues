@@ -3575,5 +3575,24 @@
    "instagram": "18122855008969875",
    "facebook": "2459873208157513"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "En diciembre la natilla tiene más fans que cualquier artista.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "en diciembre la natilla tiene mas fans que cualquier artista",
+  "fecha": "2026-12-27",
+  "hora": "21:01",
+  "turno": "21",
+  "imagen": "publicadas/2026-12/20261227_210141_frase.jpg",
+  "ids": {
+   "instagram": "18132890179856494",
+   "facebook": "122116075197566771"
+  },
+  "historia": {
+   "instagram": "18138681211747788",
+   "facebook": "1159366670057808"
+  }
  }
 ]
