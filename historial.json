@@ -3765,5 +3765,24 @@
    "instagram": "18002132238098567",
    "facebook": "2443063486450297"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Ya se va a acabar el año y yo todavía digo \"el año pasado\" cuando hablo del 2025.",
+  "origen": "banco",
+  "tema": "fin_de_ano",
+  "clave": "ya se va a acabar el ano y yo todavia digo el ano pasado cuando hablo del 2025",
+  "fecha": "2026-12-29",
+  "hora": "16:01",
+  "turno": "16",
+  "imagen": "publicadas/2026-12/20261229_160148_frase.jpg",
+  "ids": {
+   "instagram": "17961430632339111",
+   "facebook": "122116625181566771"
+  },
+  "historia": {
+   "instagram": "17902077285419447",
+   "facebook": "1654290903044660"
+  }
  }
 ]
