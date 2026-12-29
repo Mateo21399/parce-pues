@@ -3708,5 +3708,24 @@
    "instagram": "18129398174474686",
    "facebook": "2169104510637151"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Las luces del barrio prendidas y yo con la factura de la luz en modo suspenso.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "las luces del barrio prendidas y yo con la factura de la luz en modo suspenso",
+  "fecha": "2026-12-29",
+  "hora": "07:01",
+  "turno": "7",
+  "imagen": "publicadas/2026-12/20261229_070139_frase.jpg",
+  "ids": {
+   "instagram": "17925858000539988",
+   "facebook": "122116502757566771"
+  },
+  "historia": {
+   "instagram": "18148647091715649",
+   "facebook": "4287415778223146"
+  }
  }
 ]
