@@ -3727,5 +3727,24 @@
    "instagram": "18148647091715649",
    "facebook": "4287415778223146"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Mi mamá ya está con el \"no toquen esos buñuelos que son para la novena\".",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "mi mama ya esta con el no toquen esos bunuelos que son para la novena",
+  "fecha": "2026-12-29",
+  "hora": "10:02",
+  "turno": "10",
+  "imagen": "publicadas/2026-12/20261229_100203_frase.jpg",
+  "ids": {
+   "instagram": "18133073227657475",
+   "facebook": "122116545531566771"
+  },
+  "historia": {
+   "instagram": "18052443764832627",
+   "facebook": "2400684600687490"
+  }
  }
 ]
