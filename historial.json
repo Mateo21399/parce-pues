@@ -3670,5 +3670,24 @@
    "instagram": "18130599332303514",
    "facebook": "2311373023115519"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "El buñuelo perfecto no existe. Bueno, el de la abuela sí.",
+  "origen": "banco",
+  "tema": "diciembre",
+  "clave": "el bunuelo perfecto no existe bueno el de la abuela si",
+  "fecha": "2026-12-28",
+  "hora": "19:01",
+  "turno": "19",
+  "imagen": "publicadas/2026-12/20261228_190139_frase.jpg",
+  "ids": {
+   "instagram": "17984652297151516",
+   "facebook": "122116356759566771"
+  },
+  "historia": {
+   "instagram": "17889651780697088",
+   "facebook": "2224784138074700"
+  }
  }
 ]
