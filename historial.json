@@ -3822,5 +3822,24 @@
    "instagram": "18033256928879071",
    "facebook": "1161441466876931"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "El aguacero de las 3 de la tarde en Medellín es más puntual que yo.",
+  "origen": "banco",
+  "tema": "ciudad",
+  "clave": "el aguacero de las 3 de la tarde en medellin es mas puntual que yo",
+  "fecha": "2026-12-30",
+  "hora": "07:01",
+  "turno": "7",
+  "imagen": "publicadas/2026-12/20261230_070150_frase.jpg",
+  "ids": {
+   "instagram": "18036723587879460",
+   "facebook": "122116799133566771"
+  },
+  "historia": {
+   "instagram": "18182488165455300",
+   "facebook": "1517323210602629"
+  }
  }
 ]
