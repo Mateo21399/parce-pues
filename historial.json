@@ -3841,5 +3841,24 @@
    "instagram": "18182488165455300",
    "facebook": "1517323210602629"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Mi vecino pone música a todo volumen y yo me sé todo su repertorio.",
+  "origen": "banco",
+  "tema": "general",
+  "clave": "mi vecino pone musica a todo volumen y yo me se todo su repertorio",
+  "fecha": "2026-12-30",
+  "hora": "10:01",
+  "turno": "10",
+  "imagen": "publicadas/2026-12/20261230_100137_frase.jpg",
+  "ids": {
+   "instagram": "18510873457101639",
+   "facebook": "122116837527566771"
+  },
+  "historia": {
+   "instagram": "18085247072774882",
+   "facebook": "1501078201550845"
+  }
  }
 ]
