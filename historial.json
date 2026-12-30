@@ -3784,5 +3784,24 @@
    "instagram": "17902077285419447",
    "facebook": "1654290903044660"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "A las 12 del 31: abrazos, lágrimas y la tía diciendo \"este año sí\".",
+  "origen": "banco",
+  "tema": "fin_de_ano",
+  "clave": "a las 12 del 31 abrazos lagrimas y la tia diciendo este ano si",
+  "fecha": "2026-12-29",
+  "hora": "19:01",
+  "turno": "19",
+  "imagen": "publicadas/2026-12/20261229_190146_frase.jpg",
+  "ids": {
+   "instagram": "18102417848149619",
+   "facebook": "122116655715566771"
+  },
+  "historia": {
+   "instagram": "18085204697398335",
+   "facebook": "1871602550652951"
+  }
  }
 ]
