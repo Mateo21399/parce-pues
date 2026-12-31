@@ -3935,5 +3935,24 @@
    "instagram": "17922394539603321",
    "facebook": "2583188528843532"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Sí voy, pero no confirmo.",
+  "origen": "banco",
+  "tema": "actitud",
+  "clave": "si voy pero no confirmo",
+  "fecha": "2026-12-31",
+  "hora": "13:02",
+  "turno": "13",
+  "imagen": "publicadas/2026-12/20261231_130204_frase.jpg",
+  "ids": {
+   "instagram": "18194994268413141",
+   "facebook": "122117181381566771"
+  },
+  "historia": {
+   "instagram": "18095382956310534",
+   "facebook": "946284461829893"
+  }
  }
 ]
