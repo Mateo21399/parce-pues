@@ -3879,5 +3879,24 @@
    "instagram": "18044897678849797",
    "facebook": "1193656736612654"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "El año viejo se va y yo sigo debiéndole al primo.",
+  "origen": "banco",
+  "tema": "fin_de_ano",
+  "clave": "el ano viejo se va y yo sigo debiendole al primo",
+  "fecha": "2026-12-30",
+  "hora": "21:01",
+  "turno": "21",
+  "imagen": "publicadas/2026-12/20261230_210132_frase.jpg",
+  "ids": {
+   "instagram": "17971909925981447",
+   "facebook": "122116960287566771"
+  },
+  "historia": {
+   "instagram": "18001011683842956",
+   "facebook": "1683037310288150"
+  }
  }
 ]
