@@ -3917,5 +3917,23 @@
    "instagram": "18116063243312765",
    "facebook": "1491671042503495"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Si la empanada no viene con ají, yo no firmo nada.",
+  "origen": "banco",
+  "tema": "general",
+  "clave": "si la empanada no viene con aji yo no firmo nada",
+  "fecha": "2026-12-31",
+  "hora": "10:01",
+  "turno": "10",
+  "imagen": "publicadas/2026-12/20261231_100132_frase.jpg",
+  "ids": {
+   "facebook": "122117134593566771"
+  },
+  "historia": {
+   "instagram": "17922394539603321",
+   "facebook": "2583188528843532"
+  }
  }
 ]
