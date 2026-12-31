@@ -3954,5 +3954,24 @@
    "instagram": "18095382956310534",
    "facebook": "946284461829893"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Mi mamá me ve en la cama a las 11 y me pregunta si es que estoy enfermo.",
+  "origen": "banco",
+  "tema": "familia",
+  "clave": "mi mama me ve en la cama a las 11 y me pregunta si es que estoy enfermo",
+  "fecha": "2026-12-31",
+  "hora": "16:01",
+  "turno": "16",
+  "imagen": "publicadas/2026-12/20261231_160137_frase.jpg",
+  "ids": {
+   "instagram": "18112459172210853",
+   "facebook": "122117217519566771"
+  },
+  "historia": {
+   "instagram": "18122063231115723",
+   "facebook": "4313744975590919"
+  }
  }
 ]
