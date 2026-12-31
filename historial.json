@@ -3898,5 +3898,24 @@
    "instagram": "18001011683842956",
    "facebook": "1683037310288150"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Si el pico y placa me deja, salgo. Si no, me invento un plan en la casa.",
+  "origen": "banco",
+  "tema": "ciudad",
+  "clave": "si el pico y placa me deja salgo si no me invento un plan en la casa",
+  "fecha": "2026-12-31",
+  "hora": "07:01",
+  "turno": "7",
+  "imagen": "publicadas/2026-12/20261231_070137_frase.jpg",
+  "ids": {
+   "instagram": "18154648075566988",
+   "facebook": "122117095695566771"
+  },
+  "historia": {
+   "instagram": "18116063243312765",
+   "facebook": "1491671042503495"
+  }
  }
 ]
