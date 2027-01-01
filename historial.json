@@ -4068,5 +4068,24 @@
    "instagram": "17953828632072118",
    "facebook": "2307050423486270"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Medellín tiene montañas por todos lados para que uno nunca se pierda... y aun así uno se pierde.",
+  "origen": "banco",
+  "tema": "ciudad",
+  "clave": "medellin tiene montanas por todos lados para que uno nunca se pierda y aun asi uno se pierde",
+  "fecha": "2027-01-01",
+  "hora": "16:01",
+  "turno": "16",
+  "imagen": "publicadas/2027-01/20270101_160131_frase.jpg",
+  "ids": {
+   "instagram": "18477385837142612",
+   "facebook": "122117559801566771"
+  },
+  "historia": {
+   "instagram": "18107450882559273",
+   "facebook": "1914882346332659"
+  }
  }
 ]
