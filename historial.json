@@ -3973,5 +3973,24 @@
    "instagram": "18122063231115723",
    "facebook": "4313744975590919"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Uno el 31: \"el otro año sí\". Uno el otro año: \"el otro año sí\".",
+  "origen": "banco",
+  "tema": "fin_de_ano",
+  "clave": "uno el 31 el otro ano si uno el otro ano el otro ano si",
+  "fecha": "2026-12-31",
+  "hora": "19:01",
+  "turno": "19",
+  "imagen": "publicadas/2026-12/20261231_190148_frase.jpg",
+  "ids": {
+   "instagram": "18122676068032598",
+   "facebook": "122117249817566771"
+  },
+  "historia": {
+   "instagram": "18508122820110589",
+   "facebook": "929628680200554"
+  }
  }
 ]
