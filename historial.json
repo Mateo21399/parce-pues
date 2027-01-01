@@ -4049,5 +4049,24 @@
    "instagram": "18136907422839403",
    "facebook": "1534540205245258"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Año nuevo, mismo parche y misma natilla recalentada.",
+  "origen": "banco",
+  "tema": "fin_de_ano",
+  "clave": "ano nuevo mismo parche y misma natilla recalentada",
+  "fecha": "2027-01-01",
+  "hora": "13:01",
+  "turno": "13",
+  "imagen": "publicadas/2027-01/20270101_130142_frase.jpg",
+  "ids": {
+   "instagram": "18085692356741176",
+   "facebook": "122117510073566771"
+  },
+  "historia": {
+   "instagram": "17953828632072118",
+   "facebook": "2307050423486270"
+  }
  }
 ]
