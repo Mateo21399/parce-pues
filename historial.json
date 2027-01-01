@@ -3992,5 +3992,24 @@
    "instagram": "18508122820110589",
    "facebook": "929628680200554"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "El 31 hago la lista de metas del 2027. El 2 de enero ya perdí la lista.",
+  "origen": "banco",
+  "tema": "fin_de_ano",
+  "clave": "el 31 hago la lista de metas del 2027 el 2 de enero ya perdi la lista",
+  "fecha": "2026-12-31",
+  "hora": "21:01",
+  "turno": "21",
+  "imagen": "publicadas/2026-12/20261231_210156_frase.jpg",
+  "ids": {
+   "instagram": "17901715278617381",
+   "facebook": "122117270913566771"
+  },
+  "historia": {
+   "instagram": "17883857535562659",
+   "facebook": "1469397928684332"
+  }
  }
 ]
