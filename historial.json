@@ -4106,5 +4106,24 @@
    "instagram": "18664841617058589",
    "facebook": "1638697471616524"
   }
+ },
+ {
+  "tipo": "frase",
+  "texto": "Cuenta regresiva del 31: 10, 9, 8... y mi mamá todavía buscando las uvas.",
+  "origen": "banco",
+  "tema": "fin_de_ano",
+  "clave": "cuenta regresiva del 31 10 9 8 y mi mama todavia buscando las uvas",
+  "fecha": "2027-01-01",
+  "hora": "21:01",
+  "turno": "21",
+  "imagen": "publicadas/2027-01/20270101_210154_frase.jpg",
+  "ids": {
+   "instagram": "18410731792204742",
+   "facebook": "122117607747566771"
+  },
+  "historia": {
+   "instagram": "18027251774972400",
+   "facebook": "1715020500121392"
+  }
  }
 ]
